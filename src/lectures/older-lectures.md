@@ -184,6 +184,11 @@ zitiert in Computerwoche Nr. 49 v. 9.12.94
 
 ## 1995
 
+**02.02.95** “Interactive TV as seen from the Information Processing Industry”  
+Imagina, “Virtual Society and Information Highways”, Monte Carlo  
+Reported in the Süddeutsche Zeitung, 16th March 1995, p. 26: [“Video per Datenautobahn rechnet sich nicht”](/assets/uploads/2019/01/szvideo.gif)  
+[<img src="/assets/uploads/2019/01/szvideo.gif" alt="Süddeutsche Zeitung, 16th March 1995" class="press-page" loading="lazy" width="800" height="743">](/assets/uploads/2019/01/szvideo.gif)
+
 **16.02.95** “Elektronische Medien – von CD-ROM bis ITV”  
 Dialog IBM Geschäftsführung/Daimler-Benz, Möhringen
 
@@ -195,7 +200,9 @@ Arbeitgeberempfang des Oberbürgermeisters, Leonberg
 der Baden-Württembergischen Landesregierung
 
 **28.04.95** [“Multimedia – aus Sicht der IT-Industrie”](/assets/uploads/2019/01/telekom.pdf)  
-[Telekom München, neben Hultsch (DT), Middelhoff (BAG)](/assets/uploads/2019/01/szdtag.rtf)
+Telekom München, neben Hultsch (DT), Middelhoff (BAG)  
+Reported in the Süddeutsche Zeitung, 2nd May 1995, p. 22: [“Interaktives TV kommt nur langsam voran”](/assets/uploads/2019/01/szitv.jpg)  
+[<img src="/assets/uploads/2019/01/szitv.jpg" alt="Süddeutsche Zeitung, 2nd May 1995" class="press-page" loading="lazy" width="436" height="414">](/assets/uploads/2019/01/szitv.jpg)
 
 **04.05.95** “Rechtliche Fragen durch Multimedia”  
 ComMunic Symposium zu “Multimedia & Recht”, München
