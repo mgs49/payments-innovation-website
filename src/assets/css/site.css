@@ -301,3 +301,4 @@ strong, b { font-weight: 600; }
 .news-list img.clipping{max-width:100% !important;width:40rem !important;height:auto !important;max-height:none !important;object-fit:contain;border:1px solid #c9ced8}
 .dated-list{list-style:none;padding:0;margin:0 0 2rem}
 .dated-list li{margin:0 0 .8rem}
+.prose img.press-page-wide{width:22rem}

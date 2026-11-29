@@ -80,14 +80,6 @@ November 1989](/assets/uploads/2019/01/phd.gif)
 
 ***PUBLICATIONS***
 
-### 1973
-
-M. Salmony (aged 17)  
-Leserbrief “Die Privilegien von Oxford und Cambridge”  
-Süddeutsche Zeitung 22.9.1973
-
-[<img src="/assets/uploads/2019/01/sz1973.jpg" class="centre" loading="lazy" width="558" height="575">](/assets/uploads/2019/01/sz1973.jpg)
-
 ### 1985
 
 H. Schmutz, M. Salmony  
@@ -267,18 +259,6 @@ New Scientist, p.8, 11.2.95
 
 [<img src="/assets/uploads/2019/01/newscien-1024x355.gif" class="centre" loading="lazy" width="700" height="243">](/assets/uploads/2019/01/newscien.gif)
 
-(M. Salmony)  
-“Video per Datenautobahn rechnet sich nicht”  
-Süddeutsche Zeitung, 16.3.95 S.26
-
-[<img src="/assets/uploads/2019/01/szvideo.gif" class="centre" loading="lazy" width="800" height="743">](/assets/uploads/2019/01/szvideo.gif)
-
-(M. Salmony with CEOs of Bertlesmann (Middelhoff) and Telekom (Hultsch))  
-“Interaktives TV kommt nur langsam voran”  
-Süddeutsche Zeitung 2.5.95
-
-[<img src="/assets/uploads/2019/01/szitv.jpg" class="centre" loading="lazy" width="436" height="414">](/assets/uploads/2019/01/szitv.jpg)
-
 M. Salmony  
 “Information Highways / Datenautobahnen”  
 in: Kleines Lexikon der Informatik, Hrsg. Zilahi-Szabo, Oldenbourg  
@@ -388,7 +368,8 @@ Geldinstitute 4.2000
 <span id="pubs00"></span>[M. Salmony  
 “Was die Banken von Unternehmen der Informationstechnologie lernen können”  
 Der Finanzmarkt verändert sich dramatisch  
-FAZ, S. 67, 20.3.2000](/assets/uploads/2019/01/FAZ.pdf)
+FAZ, Nr. 67, S. 31, 20.3.2000](/assets/uploads/2019/01/FAZ.pdf)  
+[<img src="/assets/uploads/2019/01/FAZ-20.3.00-thumb.jpg" alt="Frankfurter Allgemeine Zeitung, 20th March 2000, page 31" class="press-page press-page-wide" loading="lazy" width="700" height="495">](/assets/uploads/2019/01/FAZ.pdf)
 
 J.-R. Flesch (M. Salmony, M. Denck, M. Schöner)  
 “Virtuelle Buchhalter – Für Visionen gibt es bei der DG Bank ein eigenes Team”  

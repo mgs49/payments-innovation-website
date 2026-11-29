@@ -149,9 +149,14 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **04.10.94** “Technische und nicht-technische Voraussetzungen für Interaktives Fernsehen” Film- und Fernsehproduzenten, Haus der Wirtschaft, Stuttgart
 
-**02.02.95** “Interactive TV as seen from the Information Processing Industry”at Imagina, “Virtual Society and Information Highways”, Monte Carlo shown on French, German, Italian TV
+**02.02.95** “Interactive TV as seen from the Information Processing Industry”at Imagina, “Virtual Society and Information Highways”, Monte Carlo shown on French, German, Italian TV  
+Reported in the Süddeutsche Zeitung, 16th March 1995, p. 26: [“Video per Datenautobahn rechnet sich nicht”](/assets/uploads/2019/01/szvideo.gif)  
+[<img src="/assets/uploads/2019/01/szvideo.gif" alt="Süddeutsche Zeitung, 16th March 1995" class="press-page" loading="lazy" width="800" height="743">](/assets/uploads/2019/01/szvideo.gif)
 
 **20.02.95** “Interaktives Fernsehen” Intendanz Südwestfunk, Baden-Baden
+
+**02.05.95** “Interaktives TV kommt nur langsam voran”, Deutsche Telekom multimedia event in Munich with Thomas Middelhoff (Bertelsmann) and Hagen Hultzsch (Telekom), reported in the [Süddeutsche Zeitung](/assets/uploads/2019/01/szitv.jpg), p. 22  
+[<img src="/assets/uploads/2019/01/szitv.jpg" alt="Süddeutsche Zeitung, 2nd May 1995" class="press-page" loading="lazy" width="436" height="414">](/assets/uploads/2019/01/szitv.jpg)
 
 **08.03.00** “Green Card – The IT Personell Market in Germany” Interview with BBC World Service
 
