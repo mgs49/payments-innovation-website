@@ -9,7 +9,7 @@ Appearances in T.V, Radio, Podcasts and other media, This section is not includi
 
 <nav aria-label="Jump to section" class="years">
 
-[Sample highlights](#highlights) [Further talks, interviews and webinars](#talks) [Asia Payments Connect](#apc) [ETPPA interviews](#etppa) [The Payments Trilogue](#tpt) [Short clips](#clips) [Further press, radio, TV and podcasts](#press)
+[Sample highlights](#highlights) [Further talks, interviews and webinars](#talks) [Asia Payments Connect](#apc) [ETPPA interviews](#etppa) [The Payments Trilogue](#tpt) [Short clips](#clips) [Further press, radio, TV and podcasts](#press) [Selected LinkedIn posts](#linkedin)
 
 </nav>
 
@@ -39,10 +39,10 @@ Appearances in T.V, Radio, Podcasts and other media, This section is not includi
 <figure><div class="video yt"><a href="https://fintechistanbul.org/2026/09/01/soylesi-michael-salmony-ile-tokenizasyon-ve-central-bank-payments-conference-2026-hakkinda/" title="Interview by FinTech Istanbul on tokenisation and the book, CR Central Bank Payments Conference, Istanbul, September 2026"><img src="/assets/video/yt/fti-cr-istanbul-2026.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Interview by FinTech Istanbul on tokenisation and the book, CR Central Bank Payments Conference, Istanbul, September 2026</span><span class="yt-note">Plays on fintechistanbul.org</span></a></div><figcaption>Interview by FinTech Istanbul on tokenisation and the book, CR Central Bank Payments Conference, Istanbul, September 2026 (2 min)</figcaption></figure>
 <figure><div class="video yt"><a href="https://www.youtube.com/watch?v=XZOTmkPw_0A" data-yt="XZOTmkPw_0A" title="“From CBDCs to Stablecoins: the future of digital money and tokenisation”, Fintech Decoded, July 2026"><img src="/assets/video/yt/fintech-decoded-2026.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “From CBDCs to Stablecoins: the future of digital money and tokenisation”, Fintech Decoded, July 2026</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“From CBDCs to Stablecoins: the future of digital money and tokenisation”, interview on the book at <a href="https://www.youtube.com/@FinstepAsia">Fintech Decoded</a>, July 2026 (49 min)</figcaption></figure>
 <figure><div class="video yt"><a href="https://www.youtube.com/watch?v=RN1HiZnfbBc" data-yt="RN1HiZnfbBc" title="“Stablecoins, CBDCs and tokenised deposits: the new playbook for financial institutions”, webinar with the co-editors of the book at The Paypers, 2026"><img src="/assets/video/yt/paypers-webinar-2026.jpg" alt="" loading="lazy" width="480" height="270"><span class="yt-play">Play: “Stablecoins, CBDCs and tokenised deposits: the new playbook for financial institutions”, webinar with the co-editors of the book at The Paypers, 2026</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“Stablecoins, CBDCs and tokenised deposits: the new playbook for financial institutions”, webinar with the co-editors of the book at The Paypers, 2026 (46 min), with <a href="https://thepaypers.com/crypto-web3-and-cbdc/interviews/stablecoins-cbdcs-and-tokenised-deposits-the-new-playbook-for-financial-institutions">article</a></figcaption></figure>
-<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-regulation-being-an-innovation-killer" title="“What they don’t tell you about regulation being an innovation killer”, Streamly, 2025"><img src="/assets/video/yt/streamly-regulation-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about regulation being an innovation killer”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments, 3: regulation is not an innovation killer, 2025 (6 min)</figcaption></figure>
-<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-consumer-goldmines" title="“What they don’t tell you about consumer goldmines”, Streamly, 2025"><img src="/assets/video/yt/streamly-consumer-goldmines-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about consumer goldmines”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments, 2: the money is not in consumer products and services (it’s in B2B), 2025 (5 min)</figcaption></figure>
-<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-customer-feedback" title="“What they don’t tell you about customer feedback”, Streamly, 2025"><img src="/assets/video/yt/streamly-customer-feedback-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about customer feedback”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments, 1: don’t ask the customer, 2025 (6 min)</figcaption></figure>
-<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=44ziX2kvozE" data-yt="44ziX2kvozE" title="Citi Talks Payments, episode 1, June 2020"><img src="/assets/video/yt/citi-talks-payments-2020.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Citi Talks Payments, episode 1, June 2020</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Citi Talks Payments, episode 1: Tony McLaughlin of Citi opens his series with “some of the most insightful people in the world of payments” by talking to Michael Salmony about the business and payments landscape after Covid, June 2020 (14 min). <a href="https://www.linkedin.com/posts/tony-mclaughlin-7b627a3_citi-talks-payments-episode-1-activity-6676997327305138178-iSF8">Promoted by Citi</a> and republished by equensWorldline</figcaption></figure>
+<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-regulation-being-an-innovation-killer" title="“What they don’t tell you about regulation being an innovation killer”, Streamly, 2025"><img src="/assets/video/yt/streamly-regulation-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about regulation being an innovation killer”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments: “Regulation is not an innovation killer”, 2025 (6 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-consumer-goldmines" title="“What they don’t tell you about consumer goldmines”, Streamly, 2025"><img src="/assets/video/yt/streamly-consumer-goldmines-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about consumer goldmines”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments: “The money is not in consumer products and services (it’s in B2B)”, 2025 (5 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-customer-feedback" title="“What they don’t tell you about customer feedback”, Streamly, 2025"><img src="/assets/video/yt/streamly-customer-feedback-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about customer feedback”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments: “Don’t ask the customer”, 2025 (6 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=44ziX2kvozE" data-yt="44ziX2kvozE" title="Citi Talks Payments, episode 1, June 2020"><img src="/assets/video/yt/citi-talks-payments-2020.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Citi Talks Payments, episode 1, June 2020</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Launching episode of “Citi Talks Payments”: Salmony is presented amongst “some of the most insightful people in the world of payments”, June 2020 (14 min)</figcaption></figure>
 <figure><div class="video yt"><a href="https://www.youtube.com/watch?v=lWi_7ZVDbd8" data-yt="lWi_7ZVDbd8" title="“PSD2 will change the world and unleash third party creativity in banking”, interview at Future of Payments, Amsterdam, July 2017"><img src="/assets/video/yt/future-of-payments-amsterdam-2017.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “PSD2 will change the world and unleash third party creativity in banking”, interview at Future of Payments, Amsterdam, July 2017</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“PSD2 will change the world and unleash third party creativity in banking”, interview at Future of Payments, Amsterdam, July 2017 (8 min), with <a href="http://zelfsturing.it/psd2-will-change-the-world-and-unleash-third-party-creativity-banking-and-payments/">blog</a> about the talk</figcaption></figure>
 <figure><div class="video yt"><a href="https://www.youtube.com/watch?v=FpO47VrA-6k" data-yt="FpO47VrA-6k" title="Finextra interview: Innovation is “new” and “adds value”, NACHA Payments Innovation Alliance, Barcelona, June 2015"><img src="/assets/video/yt/finextra-innovation-2015.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Finextra interview: Innovation is “new” and “adds value”, NACHA Payments Innovation Alliance, Barcelona, June 2015</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Finextra interview: innovation is “new” and “adds value”, NACHA Payments Innovation Alliance meeting, Barcelona, June 2015 (3 min)</figcaption></figure>
 <figure><div class="video yt"><a href="https://vimeo.com/62737180" title="EPCA Payment Summit, Brussels, March 2013"><img src="/assets/video/yt/epca-2013.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: EPCA Payment Summit, Brussels, March 2013</span><span class="yt-note">Plays on Vimeo</span></a></div><figcaption>Interviewed at the EPCA Payment Summit, Brussels, March 2013 (2 min)</figcaption></figure>
@@ -163,7 +163,7 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 **10.01.01** Interview in the Financial Times Deutschland: [“3 Banken Modell – Vertriebsbank Szenarien”](/assets/uploads/2019/01/FTD-10.1.01-page20.pdf) (p. 20)  
 [<img src="/assets/uploads/2019/01/FTD-10.1.01-page20-thumb.jpg" alt="Financial Times Deutschland, 10th January 2001, page 20" class="press-page" loading="lazy" width="527" height="733">](/assets/uploads/2019/01/FTD-10.1.01-page20.pdf)
 
-**11.06.01** [Pressekonferenz](/assets/uploads/2019/01/dasit-2001.pdf) mit Parl. Staatssekretärin Wolf im Bundesministerium für Forschung und Technologie  zur Ergebnispräsentation von “DASIT – Datenschutz in Telediensten”, Berlin Berichtet in Handelsblatt, Focus, Spiegel, c’t, VDI usw.
+**11.06.01** [Pressekonferenz](/assets/uploads/2019/01/dasit-2001.pdf) mit Parl. Staatssekretärin Wolf im Bundesministerium für Wirtschaft und Technologie zur Ergebnispräsentation von “DASIT – Datenschutz in Telediensten”, Berlin Berichtet in Handelsblatt, Focus, Spiegel, c’t, VDI usw.
 
 **24.01.03** Interview zu Strukturreformen in der Finanzdienstleistungsindustrie in “Who-is-Who in eFinance” durch whois Verlag
 
@@ -175,9 +175,13 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **18.1.07** EC E-Invoicing Group Members named First news report of many that the European Commission has named members of its Expert Group on Electronic Invoicing to develop a European Electronic Invoicing Framework by 2009
 
-**9.8.07** Financial Times Deutschland Bericht über Vortrag [“Innovationen überrollen den Markt”](/assets/uploads/2019/01/FTD-9.8.07-page18.pdf), citing Michael Salmony, Europäischer Zahlungsverkehrsrat (p. 18)
+**9.8.07** Financial Times Deutschland Bericht über Vortrag [“Innovationen überrollen den Markt”](/assets/uploads/2019/01/FTD-9.8.07-page18.pdf), citing Michael Salmony, Europäischer Zahlungsverkehrsrat (p. 18)  
+[<img src="/assets/uploads/2019/01/FTD-9.8.07-page18-thumb.jpg" alt="Financial Times Deutschland, 9th August 2007, page 18" class="press-page" loading="lazy" width="527" height="733">](/assets/uploads/2019/01/FTD-9.8.07-page18.pdf)
 
 **May 2008** [“Clicking the Bank Account to Buy”](/assets/uploads/2019/01/crdnpay.pdf), article by Dan Balaban in Cards & Payments quoting Michael Salmony
+
+**November 2008** Podcast interview with Dave Birch, Consult Hyperion, in the “Digital Money” series on iTunes (audio below, 21 min)  
+<audio controls preload="none" src="/assets/audio/dave-birch-podcast.mp3"></audio>
 
 **March 2009** interview with Dan Balaban “Cards & Payments Magazine” on the Payment Services Directive and how it will open up markets in Europe to non-banks
 
@@ -185,13 +189,7 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **2009** Cambridge Science Festival: VoxPop webTV recording and Question broadcast on BBC Radio4 Home Planet
 
-**November 2009** iTunes Podcast Interview with Dave Birch, Hyperion Consult (Audio below)
-
-<img src="/assets/uploads/2019/01/Salmony-iTunes-podcast-mp3-image-150x150.png" class="centre" loading="lazy" width="150" height="150">
-
 **2016** Live Webinar invitation by e-finance&paymentslaw&policy Cecile Park Publishing on why Blockchain is overhyped, and how the billions Europe is investing in real-time payments may actually pay off
-
-**19.04.16** [“Blockchain – not for payments ?”](https://www.linkedin.com/pulse/blockchain-payments-michael-salmony?trk=pulse_spock-articles) in LinkedIn with 500 views in first week
 
 **2017** Video of GSMA High Level round table on FinTech, European Internet Forum, Brussels
 
@@ -212,6 +210,8 @@ announced in tweet and Michael called [“personifizierte Cool Brittania”](htt
 
 **2020** Interviewed by Celent for the report on “Barriers to adoption of Open Banking in Europe”
 
+**June 2020** Video interview (above) by Tony McLaughlin, head of Emerging Payments and Business Development in Citi’s Treasury and Trade Solutions, on the business and payments landscape post Covid. “As articulate and thoughtful as always”. [Promoted by Citi](https://www.linkedin.com/posts/tony-mclaughlin-7b627a3_citi-talks-payments-episode-1-activity-6676997327305138178-iSF8) as kicking off Citi’s series on what “the most insightful people in the world” say about the future of payments. Republished on LinkedIn and [Twitter](https://twitter.com/eW_eu/status/1275326334370226176?s=20) by [equensWorldline](https://www.youtube.com/watch?v=TPYu1tDvUe0)
+
 **July 2020** Interview by New Money Review on developments in digital finance, payments, innovation “breaking the grip of the platforms”
 
 **2020** Interview as leading industry expert by Consult Hyperion for Emerging Payments Association “Banking on Open Payments” report
@@ -225,3 +225,27 @@ Available on [Spotify](https://lnkd.in/e-FubeZx), [Apple](https://lnkd.in/e8JUNX
 [LinkedIn](https://www.linkedin.com/posts/mirela-c-33781741_banking-tokenization-stablecoins-ugcPost-7472273535336542208-Q0ro/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
 
 **November 2026** [Report](https://fintechistanbul.org/2026/11/20/dr-michael-salmony-singapore-fintech-festival-2026da-teknoloji-kadar-finansal-duzenlemeler-de-gundemdeydi/) by Fintech Istanbul on Michael Salmony's impressions of the Singapore FinTech Festival 2026: AI, tokenisation and quantum as the main themes, with financial regulation drawing as much attention as technology
+
+<h2 id="linkedin">Selected LinkedIn posts</h2>
+
+**19.04.16** [“Blockchain – not for payments ?”](https://www.linkedin.com/pulse/blockchain-payments-michael-salmony?trk=pulse_spock-articles), article with 500 views in the first week
+
+**25.02.26** [The book “Tokenisation of Money”](https://www.linkedin.com/feed/update/urn:li:activity:7432418671374999552/) is coming out with Springer
+
+**24.05.26** [Article on the book](https://www.linkedin.com/feed/update/urn:li:activity:7464203831980163072/) in Central Bank Payments News
+
+**08.06.26** [Baku Fintech Summit](https://www.linkedin.com/feed/update/urn:li:activity:7469729374695661570/), Azerbaijan, with the central bank and government
+
+**09.06.26** [“Never, ever again #Lufthansa”](https://www.linkedin.com/feed/update/urn:li:activity:7470177037605875714/): what business class looks like now
+
+**05.09.26** [Presenting the book](https://www.linkedin.com/feed/update/urn:li:activity:7501980325904838656/) at the Central Bank Payments Conference, Istanbul
+
+**22.09.26** [“What they don’t tell you about tokenised money”](https://www.linkedin.com/feed/update/urn:li:activity:7508033240637825024/): three points from the keynote at the Financial Innovation Forum, London
+
+**05.11.26** [At one of the coldest places on earth](https://www.linkedin.com/feed/update/urn:li:activity:7524111019389140993/): an IBM quantum computer and what it means for encryption
+
+**09.11.26** [“From Tokenization to Transformation”](https://www.linkedin.com/feed/update/urn:li:activity:7525437928664367104/): three central banks, the leading euro stablecoin consortium and the forerunner on tokenised deposits on one stage
+
+**18.11.26** [Singapore FinTech Festival](https://www.linkedin.com/feed/update/urn:li:activity:7528782954404184064/): one of the best fora for a long time
+
+**19.11.26** [Europe wants to shift card payments to A2A](https://www.linkedin.com/feed/update/urn:li:activity:7529182063841681408/): in South-East Asia this is already the norm
