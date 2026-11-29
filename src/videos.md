@@ -87,7 +87,7 @@ Host of the ETPPA video interview series “Everything FinTech” on YouTube, wi
 
 <h2 id="tpt">The Payments Trilogue</h2>
 
-A bi-weekly video podcast on European payments, discussing key trends with regulators, banks and other stakeholders.  
+A bi-weekly video podcast on European payments, discussing key trends with top regulators, banks and other stakeholders.  
 Michael Salmony moderates as the independent voice, Ralf Ohlhausen brings the fintech view and a banker the bank view: first Gijs Boudewijn, then Javier Santamaría and now Christian Schäfer.  
 All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are available on YouTube, podcast platforms and social media:
 
@@ -121,10 +121,6 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 </div>
 
 <h2 id="press">Further press, radio, TV and podcasts</h2>
-
-**1968** starred in “Gentlemen von der Stange” – TV programme broadcast in Germany and Switzerland about British education (Boarzell, King’s Canterbury, Eton, Cambridge) by Westdeutscher Rundfunk, Cologne
-
-**1980s** spoken various roles in “Five o’Clock Special” – English language radio series by Süddeutscher Rundfunk, Stuttgart
 
 **25.04.94** “Zukunft der Kommunikationstechniken” Presseöffentliches Fachgespräch mit SPD Bayern
 
