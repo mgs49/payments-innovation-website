@@ -103,6 +103,7 @@ Keynote “What they don’t tell you about Tokenised Money” at [Financial Inn
 
 **27-29.9.26**  
 Book presentation at Academy and Moderation of plenary panel on Tokenisation with three central banks (DNB, BuBa, BdF), Qivalis, DZ BANK/CBMT at [CB&DC Conference](https://www.cbdc-conference.com/), Amsterdam  
+
 **7-8.10.26**  
 Speaker of “Blockchain, Tokenized Assets, Stablecoins & CBDCs: The Future of Digital Finance” Panel and moderator of Panel on [“The Digital Money Revolution: Digital Assets, Blockchain, Tokenization, Stablecoins, CBDCs & CBMTs](https://www.linkedin.com/posts/t-douminlian-2396a315a_fintechweek2026-digitalfinance-digitalassets-share-7501159325793705984-1moW/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)” at totally chaotic [Frankfurt FinTech Week](https://eufintechweek.com/)  
 <img src="/assets/uploads/2026/09/1788415746827-300x240.jpeg" loading="lazy" width="423" height="338">
@@ -120,6 +121,7 @@ Invited as keynote speaker at the Annual Conference of the Banking Supervision D
 
 **24.1.25**  
 “Industrial Policy & Leapfrog” at CEPS-ECRI Think Tank  
+
 **17-21.2.25**  
 Chair of [Digital Assets](https://www.linkedin.com/posts/activity-7293774106724888576-q9ay?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) panel with hat Bank of Japan, Head D€ at Bundesbank, Director Global Digital Finance, IMF at Central Bank Payments Conference and Global Payments Summit, Currency Research, Paris  
 <img src="/assets/uploads/2025/02/cr.jpg" loading="lazy" width="270" height="270">  
@@ -130,13 +132,16 @@ Keynote: “Moving Beyond B2C Fintech To B2B Fintech – Is This A Bright New Fu
 [Linkedin](https://www.linkedin.com/posts/activity-7271409445048352768-x5XR?utm_source=share&utm_medium=member_desktop)  
 Featured as “Three Quick-Fire [Keynotes at FinovateEurope You Won’t Want to Miss](https://finovate.com/three-quick-fire-keynotes-at-finovateeurope-you-wont-want-to-miss/)”  
 <img src="/assets/uploads/2025/02/finovate.jpg" loading="lazy" width="295" height="128">  
+
 **11.3.25**  
 Graduate Class Lecture on “Open Banking and API Economy” at Istanbul University
 
 **19.3.25**  
 Guest speaker on “CBDC, Leapfrog and Industrial Policy” at the payments committee of EuroCommerce, the principal European organisation representing the retail and wholesale sector with national associations in 28 countries  
+
 **31.3.25**  
 Talk on CBDC at the “[Digital Currencies & Smart Payments Working Group](https://www.abe-eba.eu/thought-leadership-innovation/digital-currencies-smart-payments-working-group/)” of the Euro Banking Association  
+
 **27.3.25**  
 Panellist on [Digital Euro Conference](https://digital-euro-conference.de/en/) Frankfurt at roundtable discussion “Rethinking CBDCs: Risks, Repercussions, and Alternatives”, a platform where CBDC skeptics can openly voice their perspectives, discuss potential pitfalls, and explore viable alternatives to central bank digital currencies  
 <img src="/assets/uploads/2025/02/DEC25-Speaker-Card-Michael-Salmony-smaller-300x169.jpg" loading="lazy" width="300" height="169">
@@ -169,6 +174,7 @@ Excellence in Digital Banking 4.0, Istanbul, Turkey
 **12.6.25**  
 Panel on Making European Payments Great Again at the [EuroCommerce Payments Day,](https://www.eurocommerce.eu/events/payments-day/) with Head of SIBS, Head of EPC, Head of EPI, Rulebook Head DigitalEuro, Brussels  
 My very popular [LinkedIn post](https://www.linkedin.com/posts/activity-7339253666131918848-X4CW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) on the highlights  
+
 **24.6.25**  
 [Webinar](https://www.linkedin.com/posts/valerie-nowak-7270192_join-dr-michael-salmony-and-i-on-june-24th-activity-7341201005579051009-YqkU/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) with Mastercard EVP EMEA&AP Head Open Finance on “Unlocking new opportunities with Open Finance in Europe”  
 <img src="/assets/uploads/2025/06/MC-webinar-Unlocking-new-business-opportunities-300x169.png" loading="lazy" width="300" height="169">  
@@ -2297,6 +2303,7 @@ Zukunft von Mobile Payments Commerzbank Mittelstandsbank und weitere Führungskr
 International Payments Summit [IPS](http://www.informaglobalevents.com/event/International-Payments-Summit), London  
 • The Future of Money “Is it now time to get rid of cash?” with President Russian e-Money association  
 • Keynote opening speech (for CEO) “Reconsidering the traditional way of working in the payments market”  
+
 **18.4.12** “Infrastructure Convergence and Innovation” Expert Session “Are we becoming Over-Infrastructured?” at [11th International EPCA Summit](http://transactives.com/onpayments/epcasummit/Event.aspx)“Rethinking Transactions: Fostering Europe’s Digital Agenda” with EU Commissioner Neelie Kroes, Rita Wezenbeek (Head of DG Competition Unit, Payment Systems) etc, Rome
 
 **26.-27.4.12**

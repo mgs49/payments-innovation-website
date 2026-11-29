@@ -299,6 +299,7 @@ featuring M. Salmony, ING Head of Transaction Business, Spanish National Central
 cited by Prof. Krüger in [“The spread of branch banking and the demand for cash in post-war Germany”](https://www.researchgate.net/publication/309680471_The_spread_of_branch_banking_and_the_demand_for_cash_in_post-war_Germany), “Research on Money in the Economy” (ROME), ISSN 1865-7052, October 2016  
 [cited ](http://consulthyperion.cmail20.com/t/ViewEmail/j/2C518431198C01E2/303C392330259CD9C67FD2F38AC4859C)Salmony as “The Victor Meldrew of Blockchain”  
 and in [Cash & Treasury Management](https://ctmfile.com/story/six-payments-experts-give-verdict-on-potential-of-blockchain-epc)  
+
 **[“Blockchain – not for payments ?”](https://www.linkedin.com/pulse/blockchain-payments-michael-salmony?trk=pulse_spock-articles)** in LinkedIn with 500+ views in first week and [article](https://www.cloudcomputing-news.net/news/2017/mar/08/how-data-acceleration-will-make-blockchain-even-more-secure/) about my text, and republished by Payments International, and Invited by The Telegraph’s Director of Programming for a filmed thought leadership interview on “The Digital Transformation”  
 Cited extensively (and wrongly) on “PSD2: The Ayers Rock of payments” in [Banking Technology](http://www.bankingtech.com/category/format/magazine/) December/January 2016  
 Republished by [FinTech Futures](https://www.bankingtech.com/2018/01/blockchain-not-for-payments/), January 2018 and [InsurTech Rising](https://knect365.com/insurtech/) 2018
@@ -307,6 +308,7 @@ Republished by [FinTech Futures](https://www.bankingtech.com/2018/01/blockchain
 in [BIT Banking and Information Technology Band 17, Heft 2, Juli 2016 pp6-8](/assets/uploads/2019/01/BIT-Juli-2016_Blockchain_Salmony.pdf)  
 [cited](http://aisel.aisnet.org/wi2017/track09/paper/6/) in “The Impact of Blockchain Technology on Business Models in the Payments Industry” by F. Holotiuk, F. Pisani and Prof. J. Moormann, as part of research into Blockchain Technology in Payment and presented at international [conference](https://web.archive.org/web/20160616135016/http://wi2017.ch:80/de/track9) for Wirtschaftsinformatik St Gallen  
 and cited in [“](http://scholar.google.de/scholar_url?url=http://ecis2018.eu/wp-content/uploads/2018/09/2189-doc.pdf&hl=en&sa=X&d=290158635453745050&scisig=AAGBfm3HGAnESo7oMXCynZwW_0Zq-rYY9A&nossl=1&oi=scholaralrt&hist=-jS5ZWEAAAAJ:1957707047537584952:AAGBfm3AK84H8UUNmVidVb2udAWN8myYWQ)[ORGANIZATIONAL ADOPTION OF DIGITAL INNOVATION: THE CASE OF BLOCKCHAIN TECHNOLOGY](http://scholar.google.de/scholar_url?url=http://ecis2018.eu/wp-content/uploads/2018/09/2189-doc.pdf&hl=en&sa=X&d=290158635453745050&scisig=AAGBfm3HGAnESo7oMXCynZwW_0Zq-rYY9A&nossl=1&oi=scholaralrt&hist=-jS5ZWEAAAAJ:1957707047537584952:AAGBfm3AK84H8UUNmVidVb2udAWN8myYWQ)[”](http://scholar.google.de/scholar_url?url=http://ecis2018.eu/wp-content/uploads/2018/09/2189-doc.pdf&hl=en&sa=X&d=290158635453745050&scisig=AAGBfm3HGAnESo7oMXCynZwW_0Zq-rYY9A&nossl=1&oi=scholaralrt&hist=-jS5ZWEAAAAJ:1957707047537584952:AAGBfm3AK84H8UUNmVidVb2udAWN8myYWQ) by F. Holotiuk, F. Pisani and Prof. J. Moormann at Twenty-Sixth European Conference on Information Systems (ECIS2018), Portsmouth, UK  
+
 **[“Opening up may be good for you: making PSD II access to accounts work in practice”](/assets/uploads/2019/01/Opening-up-may-be-good-for-you-Salmony.pdf)**  
 in [Banking Technology](http://www.bankingtech.com/583032/opening-up-may-be-good-for-you-making-psd-ii-access-to-accounts-work-in-practice/) 16 Sept 2016 with 14.500 readers and 80.000 unique monthly visitors, [SIBOS](http://www.bankingtech.com/sibos/) news racks all week, [equensWorldline](https://equensworldline.com/about-equensworldline/newsandpress/bankingtechpsd2.jsp) news, Payments International blog, [tweeted](https://twitter.com/Equens/status/776789375673835520?cn=bWVudGlvbg%3D%3D&refsrc=email)
 
@@ -432,10 +434,15 @@ Cited in “Apple – Pay, Towards the Acceptance of German Customers” in[Asia
 ## 2010
 
 **“Elektronische Rechnungsabwicklung in Europa: Gegenwart & Zukunft”** Michael Salmony & Bo Harald, Chairman European Commission Expert Group on eInvoicing [BIT](http://bitreport.com/) Band 10, Heft 3, Dez 2009 “Banking and Technology” des ibi Research an der Uni Regensburg und FIT European Research Centres for Finance and IT also in: [“Elektronische Rechnungsabwicklung – einfach, effizient, sicher. Teil I: Rahmenbedingungen und MarktüberblickEinführung”](https://web.archive.org/web/20210924180942/http://www.teil1.elektronische-rechnungsabwicklung.de/) (ISBN 978-3-940416-21-6) S. 14-20 Herausgegeben von ibi Research an der Universität Regensburg in Kooperation mit dem Netzwerk Elektronischer Geschäftsverkehr. Gefördert durch das Deutsche Bundesministerium für Wirtschaft und Technologie also as: **White Paper** Equens 2010  
+
 **“Cash is King”** (see 2009) translated in Italian Employee Magazine  
+
 **Expert Interview** by LBBW on [Mobile NFC Payments](/assets/uploads/2019/01/NFCInterview.rtf)  
+
 **“E-SEPA: Online Banking e-Payments – the search for interoperability, e-Mandates – just beginning, e-Invoicing – highest return”**  in Equens’ EQ Magazine 2010 (pp30-32)  
+
 **“Dial ‘S’ for SEPA”** quoted comment on Mobile Payments and SEPA in [FX&MM magazine](http://www.fx-mm.com/), 16.8.2010  
+
 **“Anpassen oder Aussterben”** (D edition) **“Aanpassen of Uitsterven”** (NL edition) in Equens Express Vol 1 No 2 2010
 
 see [older publications](/publications/my-older-publications/), my patent, my thesis, diplomas I have supervised, where I have been cited etc.
