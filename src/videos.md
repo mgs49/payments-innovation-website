@@ -9,7 +9,7 @@ Appearances in T.V, Radio, Podcasts and other media, This section is not includi
 
 <nav aria-label="Jump to section" class="years">
 
-[Sample highlights](#highlights) [Further talks, interviews and webinars](#talks) [Asia Payments Connect](#apc) [ETPPA interviews](#etppa) [The Payments Trilogue](#tpt) [Short clips](#clips) [Further press, radio, TV and podcasts](#press) [Selected LinkedIn posts](#linkedin)
+[Sample highlights](#highlights) [Further talks, interviews and webinars](#talks) [Asia Payments Connect](#apc) [ETPPA interviews](#etppa) [The Payments Trilogue](#tpt) [Short clips](#clips) [Further press, radio, TV and podcasts](#press)
 
 </nav>
 
@@ -225,27 +225,3 @@ Available on [Spotify](https://lnkd.in/e-FubeZx), [Apple](https://lnkd.in/e8JUNX
 [LinkedIn](https://www.linkedin.com/posts/mirela-c-33781741_banking-tokenization-stablecoins-ugcPost-7472273535336542208-Q0ro/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
 
 **November 2026** [Report](https://fintechistanbul.org/2026/11/20/dr-michael-salmony-singapore-fintech-festival-2026da-teknoloji-kadar-finansal-duzenlemeler-de-gundemdeydi/) by Fintech Istanbul on Michael Salmony's impressions of the Singapore FinTech Festival 2026: AI, tokenisation and quantum as the main themes, with financial regulation drawing as much attention as technology
-
-<h2 id="linkedin">Selected LinkedIn posts</h2>
-
-**19.04.16** [“Blockchain – not for payments ?”](https://www.linkedin.com/pulse/blockchain-payments-michael-salmony?trk=pulse_spock-articles), article with 500 views in the first week
-
-**25.02.26** [The book “Tokenisation of Money”](https://www.linkedin.com/feed/update/urn:li:activity:7432418671374999552/) is coming out with Springer
-
-**24.05.26** [Article on the book](https://www.linkedin.com/feed/update/urn:li:activity:7464203831980163072/) in Central Bank Payments News
-
-**08.06.26** [Baku Fintech Summit](https://www.linkedin.com/feed/update/urn:li:activity:7469729374695661570/), Azerbaijan, with the central bank and government
-
-**09.06.26** [“Never, ever again #Lufthansa”](https://www.linkedin.com/feed/update/urn:li:activity:7470177037605875714/): what business class looks like now
-
-**05.09.26** [Presenting the book](https://www.linkedin.com/feed/update/urn:li:activity:7501980325904838656/) at the Central Bank Payments Conference, Istanbul
-
-**22.09.26** [“What they don’t tell you about tokenised money”](https://www.linkedin.com/feed/update/urn:li:activity:7508033240637825024/): three points from the keynote at the Financial Innovation Forum, London
-
-**05.11.26** [At one of the coldest places on earth](https://www.linkedin.com/feed/update/urn:li:activity:7524111019389140993/): an IBM quantum computer and what it means for encryption
-
-**09.11.26** [“From Tokenization to Transformation”](https://www.linkedin.com/feed/update/urn:li:activity:7525437928664367104/): three central banks, the leading euro stablecoin consortium and the forerunner on tokenised deposits on one stage
-
-**18.11.26** [Singapore FinTech Festival](https://www.linkedin.com/feed/update/urn:li:activity:7528782954404184064/): one of the best fora for a long time
-
-**19.11.26** [Europe wants to shift card payments to A2A](https://www.linkedin.com/feed/update/urn:li:activity:7529182063841681408/): in South-East Asia this is already the norm

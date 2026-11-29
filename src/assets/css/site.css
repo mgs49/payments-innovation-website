@@ -299,3 +299,5 @@ strong, b { font-weight: 600; }
 .prose img.press-page{width:11rem;height:auto;border:1px solid #c9ced8;margin:.4rem 0 .2rem;display:block}
 .prose audio{display:block;width:100%;max-width:28rem;margin:.4rem 0}
 .news-list img.clipping{max-width:100% !important;width:40rem !important;height:auto !important;max-height:none !important;object-fit:contain;border:1px solid #c9ced8}
+.dated-list{list-style:none;padding:0;margin:0 0 2rem}
+.dated-list li{margin:0 0 .8rem}
