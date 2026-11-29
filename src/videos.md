@@ -36,6 +36,18 @@ Appearances in T.V, Radio, Podcasts and other media, This section is not includi
 <figure><div class="video yt"><a href="https://www.youtube.com/watch?v=SWXjFIKI7sk" data-yt="SWXjFIKI7sk" title="Open Banking in mainland Europe, Oxford AI in Fintech and Open Banking Programme, August 2021"><img src="/assets/video/yt/oxford-open-banking-europe-2021.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Open Banking in mainland Europe, Oxford AI in Fintech and Open Banking Programme, August 2021</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Open Banking in mainland Europe, Oxford AI in Fintech and Open Banking Programme, August 2021 (4 min)</figcaption></figure>
 <figure><div class="video yt"><a href="https://www.youtube.com/watch?v=exWHDKO3uyI" data-yt="exWHDKO3uyI" title="“EPI - Towards a Pan-European Payments Solution”, NACHA Global Payments Alliance panel with EPI CEO Martina Weimert, May 2021"><img src="/assets/video/yt/nacha-epi-2021.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “EPI - Towards a Pan-European Payments Solution”, NACHA Global Payments Alliance panel with EPI CEO Martina Weimert, May 2021</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“EPI - Towards a Pan-European Payments Solution”, NACHA Global Payments Alliance panel with EPI CEO Martina Weimert, May 2021 (62 min)</figcaption></figure>
 <figure><video class="video-own" controls preload="none" poster="/assets/video/salmony-interview-amsterdam-2017.jpg" width="1280" height="720"><source src="/assets/video/salmony-interview-amsterdam-2017.mp4" type="video/mp4"></video><figcaption>Interview on PSD2, Future of Payments, Amsterdam 2017 (2 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://fintechistanbul.org/2026/09/01/soylesi-michael-salmony-ile-tokenizasyon-ve-central-bank-payments-conference-2026-hakkinda/" title="Interview by FinTech Istanbul on tokenisation and the book, CR Central Bank Payments Conference, Istanbul, September 2026"><img src="/assets/video/yt/fti-cr-istanbul-2026.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Interview by FinTech Istanbul on tokenisation and the book, CR Central Bank Payments Conference, Istanbul, September 2026</span><span class="yt-note">Plays on fintechistanbul.org</span></a></div><figcaption>Interview by FinTech Istanbul on tokenisation and the book, CR Central Bank Payments Conference, Istanbul, September 2026 (2 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=XZOTmkPw_0A" data-yt="XZOTmkPw_0A" title="“From CBDCs to Stablecoins: the future of digital money and tokenisation”, Fintech Decoded, July 2026"><img src="/assets/video/yt/fintech-decoded-2026.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “From CBDCs to Stablecoins: the future of digital money and tokenisation”, Fintech Decoded, July 2026</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“From CBDCs to Stablecoins: the future of digital money and tokenisation”, interview on the book at <a href="https://www.youtube.com/@FinstepAsia">Fintech Decoded</a>, July 2026 (49 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=RN1HiZnfbBc" data-yt="RN1HiZnfbBc" title="“Stablecoins, CBDCs and tokenised deposits: the new playbook for financial institutions”, webinar with the co-editors of the book at The Paypers, 2026"><img src="/assets/video/yt/paypers-webinar-2026.jpg" alt="" loading="lazy" width="480" height="270"><span class="yt-play">Play: “Stablecoins, CBDCs and tokenised deposits: the new playbook for financial institutions”, webinar with the co-editors of the book at The Paypers, 2026</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“Stablecoins, CBDCs and tokenised deposits: the new playbook for financial institutions”, webinar with the co-editors of the book at The Paypers, 2026 (46 min), with <a href="https://thepaypers.com/crypto-web3-and-cbdc/interviews/stablecoins-cbdcs-and-tokenised-deposits-the-new-playbook-for-financial-institutions">article</a></figcaption></figure>
+<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-regulation-being-an-innovation-killer" title="“What they don’t tell you about regulation being an innovation killer”, Streamly, 2025"><img src="/assets/video/yt/streamly-regulation-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about regulation being an innovation killer”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments, 3: regulation is not an innovation killer, 2025 (6 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-consumer-goldmines" title="“What they don’t tell you about consumer goldmines”, Streamly, 2025"><img src="/assets/video/yt/streamly-consumer-goldmines-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about consumer goldmines”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments, 2: the money is not in consumer products and services (it’s in B2B), 2025 (5 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://streamly.video/video/what-they-don-t-tell-you-about-customer-feedback" title="“What they don’t tell you about customer feedback”, Streamly, 2025"><img src="/assets/video/yt/streamly-customer-feedback-2025.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “What they don’t tell you about customer feedback”, Streamly, 2025</span><span class="yt-note">Plays on streamly.video</span></a></div><figcaption>Streamly series on debunking myths in payments, 1: don’t ask the customer, 2025 (6 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=44ziX2kvozE" data-yt="44ziX2kvozE" title="Citi Talks Payments, episode 1, June 2020"><img src="/assets/video/yt/citi-talks-payments-2020.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Citi Talks Payments, episode 1, June 2020</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Citi Talks Payments, episode 1: Tony McLaughlin of Citi opens his series with “some of the most insightful people in the world of payments” by talking to Michael Salmony about the business and payments landscape after Covid, June 2020 (14 min). <a href="https://www.linkedin.com/posts/tony-mclaughlin-7b627a3_citi-talks-payments-episode-1-activity-6676997327305138178-iSF8">Promoted by Citi</a> and republished by equensWorldline</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=lWi_7ZVDbd8" data-yt="lWi_7ZVDbd8" title="“PSD2 will change the world and unleash third party creativity in banking”, interview at Future of Payments, Amsterdam, July 2017"><img src="/assets/video/yt/future-of-payments-amsterdam-2017.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: “PSD2 will change the world and unleash third party creativity in banking”, interview at Future of Payments, Amsterdam, July 2017</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“PSD2 will change the world and unleash third party creativity in banking”, interview at Future of Payments, Amsterdam, July 2017 (8 min), with <a href="http://zelfsturing.it/psd2-will-change-the-world-and-unleash-third-party-creativity-banking-and-payments/">blog</a> about the talk</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=FpO47VrA-6k" data-yt="FpO47VrA-6k" title="Finextra interview: Innovation is “new” and “adds value”, NACHA Payments Innovation Alliance, Barcelona, June 2015"><img src="/assets/video/yt/finextra-innovation-2015.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Finextra interview: Innovation is “new” and “adds value”, NACHA Payments Innovation Alliance, Barcelona, June 2015</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Finextra interview: innovation is “new” and “adds value”, NACHA Payments Innovation Alliance meeting, Barcelona, June 2015 (3 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://vimeo.com/62737180" title="EPCA Payment Summit, Brussels, March 2013"><img src="/assets/video/yt/epca-2013.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: EPCA Payment Summit, Brussels, March 2013</span><span class="yt-note">Plays on Vimeo</span></a></div><figcaption>Interviewed at the EPCA Payment Summit, Brussels, March 2013 (2 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=FOXKgovPtiA" data-yt="FOXKgovPtiA" title="“A more systematic way to bring successful innovations in payments”, CBI conference, Milan, December 2011"><img src="/assets/video/yt/cbi-milan-2011.jpg" alt="" loading="lazy" width="480" height="270"><span class="yt-play">Play: “A more systematic way to bring successful innovations in payments”, CBI conference, Milan, December 2011</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>“A more systematic way to bring successful innovations in payments”, interview after the opening keynote at the CBI conference, ABI, Milan, December 2011 (3 min)</figcaption></figure>
+<figure><div class="video yt"><a href="https://www.youtube.com/watch?v=gxKPwg4uqIo" data-yt="gxKPwg4uqIo" title="Speech on cash, PLUS Forum, Moscow, November 2011"><img src="/assets/video/yt/plus-forum-moscow-2011.jpg" alt="" loading="lazy" width="960" height="540"><span class="yt-play">Play: Speech on cash, PLUS Forum, Moscow, November 2011</span><span class="yt-note">Plays from YouTube</span></a></div><figcaption>Speech on cash (“To be or not to be?”) at the PLUS Forum, Moscow, November 2011 (3 min)</figcaption></figure>
 </div>
 
 <h2 id="apc">Asia Payments Connect (APC) HardTalks and round tables</h2>
@@ -130,7 +142,8 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **11.08.94** “Elektronische Medien” Radiointerview SDR3 Schaufenster
 
-**01.09.94** [“Interaktives Fernsehen”](/assets/uploads/2019/01/leute.pdf) – Persönliche Radiosendung “SDR3 Leute” (Audio below)
+**01.09.94** [“Interaktives Fernsehen”](/assets/uploads/2019/01/leute.pdf) – Persönliche Radiosendung “SDR3 Leute” (audio below, in German, 31 min)  
+<audio controls preload="none" src="/assets/audio/sdr3-leute-1994.mp3"></audio>
 
 **20.09.94** “Neue Medien in Baden-Württemberg” Übertragene Podiumsdiskussion Stuttgart
 
@@ -144,11 +157,13 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **10.07.00** Strategische Allianz DG BANK/Siemens zu E-Commerce Presseerklärung, Vortrag zum strategischen Hintergrund
 
-**22.08.00** [Interview Financial Times Deutschland “Banken](/assets/uploads/2019/01/FTD-22.8.00-page16.pdf) suchen ihre Position auf Internet-Marktplätzen” (s. 16)
+**22.08.00** Interview in the Financial Times Deutschland: [“Banken suchen ihre Position auf Internet-Marktplätzen”](/assets/uploads/2019/01/FTD-22.8.00-page16.pdf) (p. 16)  
+[<img src="/assets/uploads/2019/01/FTD-22.8.00-page16-thumb.jpg" alt="Financial Times Deutschland, 22nd August 2000, page 16" class="press-page" loading="lazy" width="527" height="733">](/assets/uploads/2019/01/FTD-22.8.00-page16.pdf)
 
-**10.01.01** [Interview Financial Times Deutschland “3 Banken Modell – Vertriebsbank Szenarien”](/assets/uploads/2019/01/FTD-10.1.01-page20.pdf) (s. 20)
+**10.01.01** Interview in the Financial Times Deutschland: [“3 Banken Modell – Vertriebsbank Szenarien”](/assets/uploads/2019/01/FTD-10.1.01-page20.pdf) (p. 20)  
+[<img src="/assets/uploads/2019/01/FTD-10.1.01-page20-thumb.jpg" alt="Financial Times Deutschland, 10th January 2001, page 20" class="press-page" loading="lazy" width="527" height="733">](/assets/uploads/2019/01/FTD-10.1.01-page20.pdf)
 
-**11.06.01** [Pressekonferenz](/assets/uploads/2019/01/dasit.doc) mit Parl. Staatssekretärin Wolf im Bundesministerium für Forschung und Technologie  zur Ergebnispräsentation von “DASIT – Datenschutz in Telediensten”, Berlin Berichtet in Handelsblatt, Focus, Spiegel, c’t, VDI usw.
+**11.06.01** [Pressekonferenz](/assets/uploads/2019/01/dasit-2001.pdf) mit Parl. Staatssekretärin Wolf im Bundesministerium für Forschung und Technologie  zur Ergebnispräsentation von “DASIT – Datenschutz in Telediensten”, Berlin Berichtet in Handelsblatt, Focus, Spiegel, c’t, VDI usw.
 
 **24.01.03** Interview zu Strukturreformen in der Finanzdienstleistungsindustrie in “Who-is-Who in eFinance” durch whois Verlag
 
@@ -160,9 +175,9 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **18.1.07** EC E-Invoicing Group Members named First news report of many that the European Commission has named members of its Expert Group on Electronic Invoicing to develop a European Electronic Invoicing Framework by 2009
 
-**9.8.07** [Financial Times Deutschland Bericht über Vortrag “Innovationen überrollen den Markt”](/assets/uploads/2019/01/FTD-9.8.07-page18.pdf) (s. 18)
+**9.8.07** Financial Times Deutschland Bericht über Vortrag [“Innovationen überrollen den Markt”](/assets/uploads/2019/01/FTD-9.8.07-page18.pdf), citing Michael Salmony, Europäischer Zahlungsverkehrsrat (p. 18)
 
-**May 2008** Clicking the Bank Account to Buy[ Article ](/assets/uploads/2019/01/crdnpay.pdf)by Dan Balaban in Cards & Payments quoting Michael Salmony
+**May 2008** [“Clicking the Bank Account to Buy”](/assets/uploads/2019/01/crdnpay.pdf), article by Dan Balaban in Cards & Payments quoting Michael Salmony
 
 **March 2009** interview with Dan Balaban “Cards & Payments Magazine” on the Payment Services Directive and how it will open up markets in Europe to non-banks
 
@@ -174,19 +189,9 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 <img src="/assets/uploads/2019/01/Salmony-iTunes-podcast-mp3-image-150x150.png" class="centre" loading="lazy" width="150" height="150">
 
-**November 2011** Video extract of speech on cash at Moscow Plus Forum
-
-**December 2011** Video interview on Innovation Management: “A more systematic way to bring successful innovations in payments” at the [CBI Conference](https://www.youtube.com/watch?v=FOXKgovPtiA) following Keynote speech at opening session at the main Italian event for the whole international community of financial services, ABI convention centre, Milan
-
-**2013** [Video](https://www.youtube.com/watch?v=gxKPwg4uqIo) interview on [EPCA Brussels](http://vimeo.com/62737180) and [Global Payment Summit Singapore](http://vimeo.com/63513812)
-
-**2015** Video interview on [Finextra on Financial Innovation](http://www.finextra.com/video/video.aspx?videoid=901) from NACHA Payments Innovation Alliance meeting Barcelona, also shown by Equens
-
 **2016** Live Webinar invitation by e-finance&paymentslaw&policy Cecile Park Publishing on why Blockchain is overhyped, and how the billions Europe is investing in real-time payments may actually pay off
 
 **19.04.16** [“Blockchain – not for payments ?”](https://www.linkedin.com/pulse/blockchain-payments-michael-salmony?trk=pulse_spock-articles) in LinkedIn with 500 views in first week
-
-**2017** [Video interview](https://www.youtube.com/watch?v=lWi_7ZVDbd8) at Future of Payments, Amsterdam: “PSD2 will change the world and unleash third party creativity in banking – interview Michael Salmony” with [blog](http://zelfsturing.it/psd2-will-change-the-world-and-unleash-third-party-creativity-banking-and-payments/) about my talk and scripted video interview
 
 **2017** Video of GSMA High Level round table on FinTech, European Internet Forum, Brussels
 
@@ -207,8 +212,6 @@ announced in tweet and Michael called [“personifizierte Cool Brittania”](htt
 
 **2020** Interviewed by Celent for the report on “Barriers to adoption of Open Banking in Europe”
 
-**June 2020** Video interview by head of Emerging Payments and Business Development in Citi’s Treasury and Trade Solutions on the business and payments landscape post Covid. “As articulate and thoughtful as always”. [Promoted by Citi](https://www.linkedin.com/posts/tony-mclaughlin-7b627a3_citi-talks-payments-episode-1-activity-6676997327305138178-iSF8) as kicking off Citi’s series on what “the most insightful people in the world” say about the future of payments. Republished on LinkedIn and [Twitter](https://twitter.com/eW_eu/status/1275326334370226176?s=20) by [equensWorldline](https://www.youtube.com/embed/TPYu1tDvUe0?rel=0&autoplay=1)
-
 **July 2020** Interview by New Money Review on developments in digital finance, payments, innovation “breaking the grip of the platforms”
 
 **2020** Interview as leading industry expert by Consult Hyperion for Emerging Payments Association “Banking on Open Payments” report
@@ -216,26 +219,9 @@ announced in tweet and Michael called [“personifizierte Cool Brittania”](htt
 **November 2023** [“Are you ready for Digital Identity ?”](https://www.linkedin.com/posts/daviddaly-fbcs-citp_are-you-ready-for-digital-identity-activity-7127583648966430720-ajTL/?utm_source=share&utm_medium=member_ios), interview as the “extremely knowledgeable and entertaining” interviewee in Worldline’s “Navigating Digital Payments” podcast series.  
 Available on [Spotify](https://lnkd.in/e-FubeZx), [Apple](https://lnkd.in/e8JUNXRN), [Worldline](https://worldline.com/en/home/main-navigation/resources/resources-hub/podcasts/are-you-ready-for-digital-identity.html), etc
 
-**February 2025** [Interview](https://www.linkedin.com/posts/payments-innovation-technology-currency-research_pitexchange-paymentsinnovation-technology-activity-7293550494608691200-YECd/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) on Digital Assets with Currency Research
+**February 2025** [Interview](https://www.linkedin.com/posts/payments-innovation-technology-currency-research_pitexchange-paymentsinnovation-technology-activity-7293550494608691200-YECd/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) on Digital Assets with Currency Research ([episode page](https://currencyresearch.com/digital-assets-and-tokenization-of-payments-michael-salmony-season-2-episode-3/))
 
-**May-September 2025** Streamly video series on debunking myths in payments  
-[1) Don’t ask the customer](https://streamly.video/video/what-they-don-t-tell-you-about-customer-feedback)  
-[LinkedIn](https://www.linkedin.com/posts/activity-7331988663179923456-4f9e?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)  
-[2) The money is not in consumer products and services (it’s in B2B)](https://streamly.video/video/what-they-don-t-tell-you-about-consumer-goldmines)  
-[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7363165415792910337/)  
-[3) Regulation is not an innovation killer](https://streamly.video/video/what-they-don-t-tell-you-about-regulation-being-an-innovation-killer)  
-[LinkedIn](https://www.linkedin.com/posts/activity-7372170276534661120-pZiH)
-
-**June 2026** Quick-fire responses to [Finternet](https://www.linkedin.com/posts/finternetasia_quick-takes-on-cbdcs-stablecoin-and-regulation-activity-7467794894703677440-SlA-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
-
-**June 2026** Subset of interview on book with [Finternet](https://www.linkedin.com/posts/dr-michael-salmony-on-his-new-book-published-ugcPost-7470025727174787072-XfaZ/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
-
-**June 2026** [Article](https://thepaypers.com/crypto-web3-and-cbdc/interviews/stablecoins-cbdcs-and-tokenised-deposits-the-new-playbook-for-financial-institutions) and [Webinar](https://www.youtube.com/watch?v=RN1HiZnfbBc&source_ve_path=OTY3MTQ&embeds_referring_euri=https%3A%2F%2Fthepaypers.com%2F) with co-editors on the book at The Paypers  
+**June 2026** [Article](https://thepaypers.com/crypto-web3-and-cbdc/interviews/stablecoins-cbdcs-and-tokenised-deposits-the-new-playbook-for-financial-institutions) with the co-editors on the book at The Paypers (the webinar is above)  
 [LinkedIn](https://www.linkedin.com/posts/mirela-c-33781741_banking-tokenization-stablecoins-ugcPost-7472273535336542208-Q0ro/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
-
-**July 2026** Interview on book at [Fintech Decoded](https://www.youtube.com/@FinstepAsia) with 60,000 subscribers on [Youtube](https://youtu.be/XZOTmkPw_0A?si=jEYS2K6Hkp4DpWqT)  
-[LinkedIn](https://www.linkedin.com/posts/episode14-from-cbdcs-to-stablecoins-the-share-7479814770569785344-YYog/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) promotion and [again](https://www.linkedin.com/posts/episode14-from-cbdcs-to-stablecoins-the-share-7500815318383005697-brqK/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) – here is the [video](https://www.youtube.com/watch?v=XZOTmkPw_0A)
-
-**September 2026** [Interview](https://fintechistanbul.org/2026/09/01/soylesi-michael-salmony-ile-tokenizasyon-ve-central-bank-payments-conference-2026-hakkinda/) at CR Istanbul about Tokenisation & book by Fintech Istanbul
 
 **November 2026** [Report](https://fintechistanbul.org/2026/11/20/dr-michael-salmony-singapore-fintech-festival-2026da-teknoloji-kadar-finansal-duzenlemeler-de-gundemdeydi/) by Fintech Istanbul on Michael Salmony's impressions of the Singapore FinTech Festival 2026: AI, tokenisation and quantum as the main themes, with financial regulation drawing as much attention as technology

@@ -296,3 +296,6 @@ strong, b { font-weight: 600; }
 .hosts { display: flex; flex-wrap: wrap; gap: 1.2rem; max-width: 100% !important; margin-bottom: 1.5rem; }
 .hosts figure { margin: 0; width: 15rem; }
 .hosts img { width: 100%; height: 15rem; object-fit: cover; object-position: top; display: block; }
+.prose img.press-page{width:11rem;height:auto;border:1px solid #c9ced8;margin:.4rem 0 .2rem;display:block}
+.prose audio{display:block;width:100%;max-width:28rem;margin:.4rem 0}
+.news-list img.clipping{max-width:100% !important;width:40rem !important;height:auto !important;max-height:none !important;object-fit:contain;border:1px solid #c9ced8}

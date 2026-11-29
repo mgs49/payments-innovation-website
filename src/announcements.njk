@@ -12,6 +12,7 @@ description: "Awards, nominations and announcements concerning Dr Michael Salmon
     <h2>{{ a.title }}</h2>
     {%- if a.text %}<p>{{ a.text }}</p>{% endif %}
     {%- if a.image %}<p><img src="{{ a.image }}" alt="{{ a.imageAlt }}" loading="lazy"></p>{% endif %}
+    {%- if a.image2 %}<p><img src="{{ a.image2 }}" alt="{{ a.image2Alt }}" class="clipping" loading="lazy"></p>{% endif %}
   </li>
 {%- endfor %}
 </ul>
