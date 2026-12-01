@@ -342,7 +342,7 @@ Currency Research [Global Payment Summit](https://web.archive.org/web/2024040420
 Speaker at [Unchain](https://web.archive.org/web/20231207002347/https://unchainfestival.com/unchain-2024-partnerships/) Festival, Oradea, Rumania
 
 **5.9.24**  
-Co-creator of Transaction Innovation Forum (TIF APAC), Tokyo, see [Programmes](/programmes/)  
+Co-creator of Transaction Innovation Forum (TIF APAC), Tokyo, see [Programmes](/programmes/#b2b)  
 <img src="/assets/uploads/2026/12/tif-tokyo-2024.jpg" alt="Transaction Innovation Forum APAC, Tokyo, 5th September 2024" loading="lazy" width="600" height="176">
 
 **10-12.9.24**
@@ -598,7 +598,7 @@ Workshop on Monetising Open Finance at [Next FinTech Forum, Abidjan](https://www
 
 **20.11.23**
 
-Co-creator of Transaction Innovation Forum, Tokyo, see [Programmes](/programmes/)  
+Co-creator of Transaction Innovation Forum, Tokyo, see [Programmes](/programmes/#b2b)  
 <img src="/assets/uploads/2026/12/tif-tokyo-2023.jpg" alt="Transaction Innovation Forum, Tokyo, 20th November 2023" loading="lazy" width="600" height="145">  
 Promoted by [me](https://www.linkedin.com/posts/activity-7120659145388646401-le1C?utm_source=share&utm_medium=member_desktop) on LinkedIn and by [FinTech Istanbul](https://fintechistanbul.org/2023/11/08/transaction-innovation-forum-20-kasimda-basliyor/) and their [summary](https://fintechistanbul.org/2023/11/20/fintech-istanbulun-medya-sponsoru-oldugu-tokyodaki-tif-2023te-one-cikanlar/)
 
