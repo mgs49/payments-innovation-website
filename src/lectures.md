@@ -45,6 +45,7 @@ Lead trainer on Tokenised Money at [EBA Academy](https://www.abe-eba.eu/training
 
 **23-25.3.26 / 31.8.-2.9.26**  
 Presentation of book at panel “Tokenisation of Money: From Fiat Currencies to Stablecoins” at [Currency Research Central Bank Payments Conference](https://currencyresearch.com/the-central-bank-payments-conference/), Istanbul  
+<img src="/assets/uploads/2026/12/cr-central-bank-payments-conference-istanbul-2026.jpg" alt="10th Central Bank Payments Conference, Istanbul, March 2026" loading="lazy" width="300" height="300">  
 <img src="/assets/uploads/2025/12/Book-mockup-title-200x300.png" loading="lazy" width="200" height="300">
 
 **12-14.5.26**  
@@ -101,12 +102,13 @@ Payment Leaders’ Summit, an invite-only, highly curated, senior-level summit b
 Keynote “What they don’t tell you about Tokenised Money” at [Financial Innovation Forum Payments & RegTech](https://www.qubevents.com/financial-innovation-forum), London  
 <img src="/assets/uploads/2026/09/London-speakers-lineup_1200x630-1024x538.jpg" loading="lazy" width="700" height="368">
 
-**27-29.9.26**  
-Book presentation at Academy and Moderation of plenary panel on Tokenisation with three central banks (DNB, BuBa, BdF), Qivalis, DZ BANK/CBMT at [CB&DC Conference](https://www.cbdc-conference.com/), Amsterdam  
-
 **7-8.10.26**  
 Speaker of “Blockchain, Tokenized Assets, Stablecoins & CBDCs: The Future of Digital Finance” Panel and moderator of Panel on [“The Digital Money Revolution: Digital Assets, Blockchain, Tokenization, Stablecoins, CBDCs & CBMTs](https://www.linkedin.com/posts/t-douminlian-2396a315a_fintechweek2026-digitalfinance-digitalassets-share-7501159325793705984-1moW/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)” at totally chaotic [Frankfurt FinTech Week](https://eufintechweek.com/)  
 <img src="/assets/uploads/2026/09/1788415746827-300x240.jpeg" loading="lazy" width="423" height="338">
+
+**27-29.10.26**  
+Book presentation at Academy and Moderation of plenary panel on Tokenisation with three central banks (DNB, BuBa, BdF), Qivalis, DZ BANK/CBMT at [CB&DC Conference](https://www.cbdc-conference.com/), Amsterdam  
+<img src="/assets/uploads/2026/12/cbdc-conference-amsterdam-2026.jpg" alt="CB+DC Conference, Amsterdam, 27th to 29th October 2026" loading="lazy" width="300" height="317">
 
 **27-28.10.26**  
 Moderator of panel at [MoneyLIVE Nordic Banking 2026](https://moneylive-insights.com/events/nordic-banking/), Copenhagen
@@ -205,7 +207,7 @@ Moderator of [“The Global Arena: Meeting instant, real-time payment expectatio
 <img src="/assets/uploads/2025/09/all-speakers-banner-1024x682.jpg" loading="lazy" width="700" height="466">  
 [LinkedIn](https://www.linkedin.com/posts/veena-sivathasan-425871125_webinar-invitation-the-global-arena-activity-7366767415172521984-MPdy/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
 
-**15-16.11.25**  
+**15-16.9.25**  
 Moderator of “Turning Open Banking into Real Business Value” at [Payments Leaders’ Summit](https://www.payments-leaderssummit.com/), Amsterdam
 
 <img src="/assets/uploads/2025/07/fawn-300x227.jpg" loading="lazy" width="423" height="320">
@@ -339,6 +341,7 @@ Speaker at [Unchain](https://web.archive.org/web/20231207002347/https://unchainf
 **10-12.9.24**
 
 Speaker at CBDC Conference, Istanbul  
+<img src="/assets/uploads/2026/12/cbdc-conference-istanbul-2024.jpg" alt="CBDC Conference, Istanbul, September 2024" loading="lazy" width="300" height="300">  
 Promotion [article](https://fintechistanbul.org/2024/04/22/fintech-istanbul-ekibinden-dr-michael-salmony-cbdc-conference-24-konusmacilari-arasinda/) on Salmony participation by FinTech Istanbul and [Linkedin](https://www.linkedin.com/posts/fintechistanbul_fintech-i%CC%87stanbul-ekibinden-dr-michael-salmony-activity-7188084132516642816-WVPn/?utm_source=share&utm_medium=member_ios)  
 [Linkedin](https://www.linkedin.com/posts/cbdc-conference_istanbul-cbdc-fintech-activity-7186762175850418176-6clZ/?utm_source=share&utm_medium=member_ios)
 
@@ -349,6 +352,7 @@ Promotion [article](https://fintechistanbul.org/2024/04/22/fintech-istanbul-ekib
 **24-28.9.24**
 
 Currency Research – Digital Currency and Central Bank AI conferences, London  
+<img src="/assets/uploads/2026/12/cr-pit-week-london-2024.jpg" alt="Payments, Innovation & Technology Week, London, September 2024" loading="lazy" width="300" height="300">  
 Moderator on “Privacy, Security, Interoperability, Offline: Have We Made Progress?”  
 Moderator on “Digital Currency and Asset Regulation and Compliance”  
 Panellist on “AI Financial and Cyber Crime: Exploring the Risks and Mitigations”
@@ -360,6 +364,10 @@ Chair/moderator at “Digital Transformation in Banking Summit”, Amsterdam
 **6.11.24**
 
 Panel chair at [Instant Payments Summit](https://kinfos.events/ips/), Frankfurt
+
+**11.11.24**  
+Guest speaker at the webinar “AI in Financial Services and Payments”, Optimal  
+<img src="/assets/uploads/2026/12/optimal-webinar-ai-2024.jpg" alt="Optimal webinar, 11th November 2024" loading="lazy" width="526" height="262">
 
 **21-22.11.24**
 
@@ -489,6 +497,7 @@ Speaker at the [Open Finance World Congress](https://web.archive.org/web/2021022
 **23-24.5.23**
 
 Chair of [Berlin Group annual conference on NetGenPSD2](https://www.bv-events.de/berlin-group-openfinance-conference), Frankfurt  
+<img src="/assets/uploads/2026/12/berlin-group-conference-2023.jpg" alt="Berlin Group Open Finance Conference 2023, conference moderator" loading="lazy" width="600" height="315">  
 [LinkedIn](https://www.linkedin.com/posts/berlin-group-openfinance_standwithukraine-openbanking-openfinance-activity-7052285158179176449-fEUE/?utm_source=share&utm_medium=member_ios) promotion
 
 **13-14.6.23**
@@ -502,12 +511,14 @@ Headline speaker on “The Payment Revolution – Is streamlining the answer?”
 **26-28.6.23**
 
 Panellist on “Open Banking – Did it deliver what was promised? ” at [Central Bank Payments Conference](https://events.currencyresearch.com/event/3e79b9b2-82b0-4ace-953f-56c51906ce9c/summary), Cape Town  
+<img src="/assets/uploads/2026/12/cr-central-bank-payments-conference-cape-town-2023.jpg" alt="Central Bank Payments Conference, Cape Town, June 2023" loading="lazy" width="300" height="300">  
 <img src="/assets/uploads/2023/06/ob-panel-sa-815x1024.jpg" loading="lazy" width="700" height="880">  
 [LinkedIn](https://www.linkedin.com/events/centralbankpaymentsconference7070376137847152641/comments/)
 
 **28-30.6.23**
 
-Panellist on “Why CBDCs if there are already stablecoins or private label digital currencies and fiat currency solutions?” at [Global Payments Summit](https://events.currencyresearch.com/event/bc5f9584-4c11-472c-baae-338638c6daef/summary), Cape Town
+Panellist on “Why CBDCs if there are already stablecoins or private label digital currencies and fiat currency solutions?” at [Global Payments Summit](https://events.currencyresearch.com/event/bc5f9584-4c11-472c-baae-338638c6daef/summary), Cape Town  
+<img src="/assets/uploads/2026/12/cr-global-payments-summit-cape-town-2023.jpg" alt="Global Payments Summit, Cape Town, June 2023" loading="lazy" width="300" height="300">  
 
 **29-30.6.23**
 
@@ -581,6 +592,7 @@ Workshop on Monetising Open Finance at [Next FinTech Forum, Abidjan](https://www
 **20.11.23**
 
 Co-creator of Transaction Innovation Forum, Tokyo  
+<img src="/assets/uploads/2026/12/tif-tokyo-2023.jpg" alt="Transaction Innovation Forum, Tokyo, 20th November 2023" loading="lazy" width="600" height="145">  
 Promoted by [me](https://www.linkedin.com/posts/activity-7120659145388646401-le1C?utm_source=share&utm_medium=member_desktop) on LinkedIn and by [FinTech Istanbul](https://fintechistanbul.org/2023/11/08/transaction-innovation-forum-20-kasimda-basliyor/) and their [summary](https://fintechistanbul.org/2023/11/20/fintech-istanbulun-medya-sponsoru-oldugu-tokyodaki-tif-2023te-one-cikanlar/)
 
 **24.11.23**
@@ -783,6 +795,7 @@ Invited as Chair of [MENA Paytech Summit](https://informaconnect.com/mena-paytec
 **7-8.11.22**
 
 Opening day keynote TED talk on “From Finance-TPPs (Fintechs) to Everything-TPPs” at [OpenX](https://www.openxcongress.com/), London  
+<img src="/assets/uploads/2026/12/openx-london-2022.jpg" alt="OpenX, Fishmongers’ Hall, London" loading="lazy" width="600" height="314">  
   
 
 [See the post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:6995425562273996800/)
@@ -800,6 +813,7 @@ Invited as speaker and moderator at [Amsterdam Banking Forum](https://amsterdamb
 **22-23.11.22**
 
 Speaking on “Monetising APIs – the commercial opportunities of Open Banking, Open Finance, Embedded Finance, Platforms, BaaS, etc” and Panel on “Banking ass a Service” at [Africa’s Next FinTech Forum](https://nextfintechforum.com/), Abidjan  
+<img src="/assets/uploads/2026/12/abidjan-masterclass-2022.jpg" alt="Open Banking Masterclass “Monetising APIs”, Abidjan, 23rd November 2022" loading="lazy" width="300" height="320">  
   
 [LinkedIn](https://www.linkedin.com/posts/theafricafintechforum_data-management-finance-activity-6990634912563216384-netR/?utm_source=share&utm_medium=member_ios)
 
@@ -832,7 +846,8 @@ Talk with ECB on the options for the design of a central bank digital currency f
 Moderator of “Thought Leadership” webinars with Worldline Head of Strategy, M&A, Public Affairs under BrightTalk
 
 live [recordings](https://www.youtube.com/embed/1-zU_qCTQSE?rel=0&autoplay=1&&utm_source=newsletter&utm_campaign=feb_2021&utm_content=webinar-michael_salmony) as follows:  
-26.1.21 – [Staying Competitive With A Pan-European Banking System](https://www.brighttalk.com/webcast/18085/459671) – see [recording](https://www.youtube.com/embed/1-zU_qCTQSE?rel=0&autoplay=1&&utm_source=newsletter&utm_campaign=feb_2021&utm_content=webinar-michael_salmony)
+26.1.21 – [Staying Competitive With A Pan-European Banking System](https://www.brighttalk.com/webcast/18085/459671) – see [recording](https://www.youtube.com/embed/1-zU_qCTQSE?rel=0&autoplay=1&&utm_source=newsletter&utm_campaign=feb_2021&utm_content=webinar-michael_salmony)  
+<img src="/assets/uploads/2026/12/brighttalk-pan-european-banking-2021.jpg" alt="BrightTALK: Staying competitive with a pan-European banking system" loading="lazy" width="519" height="271">  
 
 > Learn more about infrastructure, [\#payment](https://twitter.com/hashtag/payment?src=hash&ref_src=twsrc%5Etfw), and [\#ConsumerTrends](https://twitter.com/hashtag/ConsumerTrends?src=hash&ref_src=twsrc%5Etfw) influencing [\#banks](https://twitter.com/hashtag/banks?src=hash&ref_src=twsrc%5Etfw) today by joining our expert Michael [@Salmony](https://twitter.com/salmony?ref_src=twsrc%5Etfw) in the first [\#webinar](https://twitter.com/hashtag/webinar?src=hash&ref_src=twsrc%5Etfw) episode of “Preparing European Banks for a Connected [\#DigitalFuture](https://twitter.com/hashtag/DigitalFuture?src=hash&ref_src=twsrc%5Etfw)”. Register now! <https://t.co/19jiIqx55f> [pic.twitter.com/levbyGvpWq](https://t.co/levbyGvpWq)
 >
@@ -904,6 +919,7 @@ Invited by Mobey Forum to chair panel on [“What Central Bank Digital Currencie
 **21-22.4.21**
 
 “The – sometimes surprising – benefits of Open Banking, Open Finance and beyond” at [APIdays global](https://www.apidays.global/singapore/), Singapore  
+<img src="/assets/uploads/2026/12/apidays-singapore-2021.jpg" alt="apidays LIVE Singapore, April 2021" loading="lazy" width="600" height="312">  
 [YouTube](https://youtu.be/08kk-SEgZbU), [Twitter](https://twitter.com/APIdaysGlobal/status/1382083218506194957), [Facebook](https://www.facebook.com/APIdays/posts/4201257836585007), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:6787850844709773313),  [Instagram](https://www.instagram.com/p/CNn2o9Dht5T/?utm_source=ig_web_copy_link)
 
 **11.5.21**
@@ -924,7 +940,8 @@ Chair of  Open Banking at AFRICA FINTECH FORUM with Nvalaye Kourouma, Youssef K
 
 **28.5.21**
 
-“CBDC – will the “mouton à cinq pattes” fly ?” at BizzPay 9.0 Payments Forum, The Hague, [video](https://youtu.be/iVl8K5Wfz-A)
+“CBDC – will the “mouton à cinq pattes” fly ?” at BizzPay 9.0 Payments Forum, The Hague, [video](https://youtu.be/iVl8K5Wfz-A)  
+<img src="/assets/uploads/2026/12/bizzpay-2021.jpg" alt="BizzPay 9.0, May 2021" loading="lazy" width="600" height="345">  
 
 **8.6.21**
 
@@ -940,6 +957,10 @@ Chair of  Open Banking at AFRICA FINTECH FORUM with Nvalaye Kourouma, Youssef K
 **mid July**
 
 “Blockchain and cryptocurrencies in Africa : Central Banks digital currencies and payment innovation” as part of Breaking Banks Africa
+
+**10.8.21**  
+Quick-off panel “Paving the global Africa fintech industry” at The Africa Fintech Forum 2021  
+<img src="/assets/uploads/2026/12/africa-fintech-forum-2021.jpg" alt="The Africa Fintech Forum 2021, quick-off panel" loading="lazy" width="600" height="337">
 
 **20.8.21**
 
@@ -1000,7 +1021,8 @@ Invited by Professor of FinTech Innovation and Entrepreneurship of Swinburne Uni
 
 **24-25.11.21**
 
-Keynote Speaker on “Identity is Bigger than Payments” at the [QUBE 9th NextGen Payments & RegTech Forum](//www.qubevents.com/npf-cyprus) at the Amathus Beach Hotel, Limassol, Cyprus
+Keynote Speaker on “Identity is Bigger than Payments” at the [QUBE 9th NextGen Payments & RegTech Forum](//www.qubevents.com/npf-cyprus) at the Amathus Beach Hotel, Limassol, Cyprus  
+<img src="/assets/uploads/2026/12/qube-limassol-2021.jpg" alt="Keynote at the 9th NextGen Payments & RegTech Forum, Limassol, November 2021" loading="lazy" width="600" height="338">  
 
 [See the post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:6858696341997023232/)
 

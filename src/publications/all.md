@@ -96,7 +96,7 @@ promoted on [LinkedIn](https://www.linkedin.com/posts/fintechistanbul_the-hidden
 
 Quoted 9 times in Edgar Dunn/Findexable’s “2023 Fintech & Advanced Payments report” on Fintech, Embedded Finance, Crypto, CBDC, see [LinkedIn](https://www.linkedin.com/posts/activity-6991319402897899520-gb4h?utm_source=share&utm_medium=member_desktop)
 
-<img src="/assets/uploads/2022/10/Michael-Salmony-EDC-Social-Media-Card9-300x300.jpg" loading="lazy" width="300" height="300">
+<img src="/assets/uploads/2022/10/Michael-Salmony-EDC-Social-Media-Card9-300x300.jpg" loading="lazy" width="300" height="300"> <img src="/assets/uploads/2026/12/edgar-dunn-fintech-advanced-payments-2023.jpg" alt="Edgar, Dunn & Company: Fintech and Advanced Payments 2023" loading="lazy" width="600" height="367">
 
 Fintech & Advanced Payments report”iDEAL and the Future of Payments in the Netherlands” published by [The Fintech Times](https://thefintechtimes.com/wordline-ideal-and-the-future-of-payments-in-the-netherlands/?utm_campaign=WL+-+FS+-+BLOG+-+AL&utm_medium=social&utm_source=linkedin), promoted by [Worldline](https://www.linkedin.com/posts/worldlinefinancialservices_wordline-ideal-and-the-future-of-payments-activity-6885172924236599296-fjNf/)
 

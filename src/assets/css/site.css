@@ -302,3 +302,4 @@ strong, b { font-weight: 600; }
 .dated-list{list-style:none;padding:0;margin:0 0 2rem}
 .dated-list li{margin:0 0 .8rem}
 .prose img.press-page-wide{width:22rem}
+.logo-wall .logo-notes a, .prose .logo-wall .logo-notes a, .alt .prose .logo-wall .logo-notes a { display: inline; width: auto; height: auto; color: inherit; text-decoration: underline; text-decoration-color: var(--gold, #f5b400); text-underline-offset: 2px; }

@@ -305,7 +305,7 @@
       "wide": true,
       "notes": [
         "AI in Fintech and Open Banking",
-        "Bank Governance Programme on “Tokenised Finance”"
+        { "text": "Bank Governance Programme on “Tokenised Finance”", "url": "https://www.sbs.ox.ac.uk/programmes/executive-education/person-programmes/oxford-bank-governance-programme" }
       ],
       "showname": true,
       "displayname": "University of Oxford, Saïd Business School",
