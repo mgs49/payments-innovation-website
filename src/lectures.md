@@ -77,6 +77,9 @@ Report
 **16-17.6.26**  
 Moderation of Panel “Translating AI adoption to real impact”, at [EBAday](https://www.ebaday.com/) “The new payments landscape: Navigating change in 2026 and beyond”, with 1,400 participants, Copenhagen, Denmark
 
+**22-26.6.26**  
+Session on “Tokenised Finance” for the bank governors at the [Oxford Bank Governance Programme](https://www.sbs.ox.ac.uk/programmes/executive-education/person-programmes/oxford-bank-governance-programme), Saïd Business School, University of Oxford
+
 **30.6.26**  
 Debater on “Strategy in the Era of Digital Currency” at the [EBA Summer School](https://www.abe-eba.eu/training-education/eba-summer-winter-schools-and-other-educational-seminars/#summer-school) “The Edge of Tomorrow: Digital playments strategy in an Era of constant change”, Sophia Antipolis/Nice, France
 
