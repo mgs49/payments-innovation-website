@@ -67,6 +67,7 @@ Interview with [The Psironi](https://www.thepsironi.com/) on his [Bankers’ Boo
 **3.6.26**  
 Panel with Token.io, Business and Trade UK, Invela on “Regulation as the Edge in Open Finance”, [Money2020](https://europe.money2020.com/), Amsterdam  
 <img src="/assets/uploads/2026/03/M2020-2026-no-banner-300x157.jpg" loading="lazy" width="300" height="157">  
+
 [Panel](https://ascentialcdn.filespin.io/api/v1/video/f2ba4aa61fff42cba647dcef864fe726/1080p-wm-video.mp4) recording  
 Report
 
@@ -130,6 +131,7 @@ Invited as keynote speaker at the Annual Conference of the Banking Supervision D
 **17-21.2.25**  
 Chair of [Digital Assets](https://www.linkedin.com/posts/activity-7293774106724888576-q9ay?utm_source=share&utm_medium=member_desktop&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) panel with hat Bank of Japan, Head D€ at Bundesbank, Director Global Digital Finance, IMF at Central Bank Payments Conference and Global Payments Summit, Currency Research, Paris  
 <img src="/assets/uploads/2025/02/cr.jpg" loading="lazy" width="270" height="270">  
+
 [Interview](https://www.linkedin.com/posts/payments-innovation-technology-currency-research_pitexchange-paymentsinnovation-technology-activity-7293550494608691200-YECd/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) podcast with CR
 
 **26.2.25**  
@@ -168,7 +170,7 @@ Chair of  [Instant Payments](https://kinfos.events/ips/) Event, Frankfurt
 [“EU’s ‘local’ payment system EPI amid rising tensions with the US”](https://fintechistanbul.org/2025/05/06/son-durum-abd-ile-artan-gerilim-ortaminda-abnin-yerli-odeme-sistemi-epi/), by FinTech Istanbul citing Salmony interview with Martina Weimert, CEO EPI
 
 **7-8.5.25**  
-Open Banking Training for US Market, [Metamorph Global](https://metamorphglobal.io/)
+Open Banking Training for US Market, [Metamorph Global](https://web.archive.org/web/20241227135653/https://metamorphglobal.io/)
 
 **14.5.25**  
 Keynote ” “Impact of AI on Payments/Financial Services”, [EACHA Payments Forum](https://www.eacha.org/activities.php), Warsaw
@@ -183,6 +185,7 @@ My very popular [LinkedIn post](https://www.linkedin.com/posts/activity-73392536
 **24.6.25**  
 [Webinar](https://www.linkedin.com/posts/valerie-nowak-7270192_join-dr-michael-salmony-and-i-on-june-24th-activity-7341201005579051009-YqkU/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) with Mastercard EVP EMEA&AP Head Open Finance on “Unlocking new opportunities with Open Finance in Europe”  
 <img src="/assets/uploads/2025/06/MC-webinar-Unlocking-new-business-opportunities-300x169.png" loading="lazy" width="300" height="169">  
+
 and [more](https://www.linkedin.com/posts/payments-cards-and-mobile_openbanking-activity-7386687866707419136-rV6A/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) and more [LinkedIns](https://www.linkedin.com/posts/payments-cards-and-mobile_join-us-for-an-engaging-and-insightful-webinar-activity-7341030672473501696-7vHd/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) from Mastercard  
 Webinar recording [here](https://www.youtube.com/watch?v=yNhgpreQEEI)
 
@@ -200,7 +203,7 @@ Debate on “AI and Regulation: Help or Hindrance?” at EBA Summer School, Acce
 
 **22-23.7.25**  
 “Impact of the Global Open Banking Phenomenon on the Middle Eastern Region – How new regulation and competition are transforming financial services”  
-Training for Middle Eastern Market, [Metamorph Global](https://metamorphglobal.io/)
+Training for Middle Eastern Market, [Metamorph Global](https://web.archive.org/web/20241227135653/https://metamorphglobal.io/)
 
 **9-11.9.25**  
 [CBDC Conference](https://www.cbdc-conference.com/), Nassau, Bahamas
@@ -208,6 +211,7 @@ Training for Middle Eastern Market, [Metamorph Global](https://metamorphglobal.i
 **11.9.25**  
 Moderator of [“The Global Arena: Meeting instant, real-time payment expectations with digital wallets”](https://thepaymentsassociation.org/) with FIS Global, Terrapay, UK Payments Association, Mastercard  
 <img src="/assets/uploads/2025/09/all-speakers-banner-1024x682.jpg" loading="lazy" width="700" height="466">  
+
 [LinkedIn](https://www.linkedin.com/posts/veena-sivathasan-425871125_webinar-invitation-the-global-arena-activity-7366767415172521984-MPdy/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)
 
 **15-16.9.25**  
@@ -216,6 +220,7 @@ Moderator of “Turning Open Banking into Real Business Value” at [Payments Le
 <img src="/assets/uploads/2025/07/fawn-300x227.jpg" loading="lazy" width="423" height="320">
 
 <img src="/assets/uploads/2025/07/Ams-closed-event-300x300.jpeg" loading="lazy" width="300" height="300">  
+
 Blog about us [trailbazers](https://www.payments-leaderssummit.com/blog/beyond-transaction-inside-minds-europes-payment-trailblazers)  
 [LinkedIn](https://www.linkedin.com/posts/payexpo_pls-paymentsleaderssummit-openbanking-activity-7364212181581602816-W27N/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU)  
 my [LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7374070705019305985/)
@@ -252,6 +257,7 @@ Conference chair/moderator at [“Open Banking & CX Transformation Forum”](htt
 Keynote Address “Central Bank Digital Currencies – Miracle Money, New World Order or Global Flop?” at [Finovate Europe](https://informaconnect.com/finovateeurope/), “THE BEST FINTECH CONFERENCE FOR THE FUTURE OF FINANCIAL SERVICES”, with 1000+ senior attendees and 500+ banks & financial institutions, London
 
 <img src="/assets/uploads/2023/11/1699703811745.jpeg" loading="lazy" width="800" height="418">  
+
 [LinkedIn](https://www.linkedin.com/posts/activity-7129074498640703488-uBhj?utm_source=share&utm_medium=member_desktop)  
 [Fintech Istanbul](https://www.linkedin.com/posts/fintechistanbul_finovateeurope-etkinli%C4%9Fi-londrada-ba%C5%9Fl%C4%B1yor-activity-7167824512879726593-N4XE?utm_source=share&utm_medium=member_desktop) promotion
 
@@ -284,6 +290,7 @@ To paraphrase Dr Michael Salmony, who spoke at this year’s Merchant Payments E
 
 <img src="/assets/uploads/2023/09/MPE-speaker-announcement-1024x610.png" loading="lazy" width="700" height="417">[LinkedIn](https://www.linkedin.com/posts/merchant-payments-ecosystem_mpe2024-merchantpaymentsecosystem-mpe2024-activity-7115643649706610688-9qkQ/?utm_source=share&utm_medium=member_ios)  
 <img src="/assets/uploads/2023/10/1696501647581-300x226.jpeg" loading="lazy" width="300" height="226">  
+
 [Video](https://www.linkedin.com/posts/merchant-payments-ecosystem_mpe2024-mpe-mpecosystem-activity-7153718628322836480-Vrg4/?utm_source=share&utm_medium=member_ios) teaser  
 [Predictions](https://www.linkedin.com/posts/merchant-payments-ecosystem_predictions-2024-activity-7157716217607151616-me0h/?utm_source=share&utm_medium=member_ios) on LinkedIn  
 Promotion by [Fintech Istanbul](https://fintechistanbul.org/2024/02/13/dr-michael-salmony-merchant-payments-ecosystem-etkinliginde-konusacak/)  
@@ -335,7 +342,7 @@ Currency Research [Global Payment Summit](https://web.archive.org/web/2024040420
 
 **18-20.6.24**
 
-“Fintech Frontiers: Sculpting the Future of Finance” at [iFX EXPO International](https://cyprus2024.ifxexpo.com/meet/speakers), City of Dreams Mediterranean Integrated Resort, Limassol, Cyprus
+“Fintech Frontiers: Sculpting the Future of Finance” at [iFX EXPO International](https://web.archive.org/web/20240613143858/https://cyprus2024.ifxexpo.com/meet/speakers), City of Dreams Mediterranean Integrated Resort, Limassol, Cyprus
 
 **19-20.6.24**
 
@@ -349,6 +356,7 @@ Co-creator of Transaction Innovation Forum (TIF APAC), Tokyo, see [Programmes](/
 
 Speaker at CBDC Conference, Istanbul  
 <img src="/assets/uploads/2026/12/cbdc-conference-istanbul-2024.jpg" alt="CBDC Conference, Istanbul, September 2024" loading="lazy" width="300" height="300">  
+
 Promotion [article](https://fintechistanbul.org/2024/04/22/fintech-istanbul-ekibinden-dr-michael-salmony-cbdc-conference-24-konusmacilari-arasinda/) on Salmony participation by FinTech Istanbul and [Linkedin](https://www.linkedin.com/posts/fintechistanbul_fintech-i%CC%87stanbul-ekibinden-dr-michael-salmony-activity-7188084132516642816-WVPn/?utm_source=share&utm_medium=member_ios)  
 [Linkedin](https://www.linkedin.com/posts/cbdc-conference_istanbul-cbdc-fintech-activity-7186762175850418176-6clZ/?utm_source=share&utm_medium=member_ios)
 
@@ -424,7 +432,7 @@ Talk on CBDC at World Banknote Summit, Amsterdam
 
 **22-23.2.23**
 
-Speaker on “The Future of Open Banking in Europe” at the exclusive invite-only [Banking Renaissance Retreat](https://bankingrenaissance.com/event/retreat2023/) of the [Amsterdam Banking Forum](https://amsterdambankingforum.com/) with Brett King, IBM, McKinsey, 50 banks from 50 countries, Amsterdam
+Speaker on “The Future of Open Banking in Europe” at the exclusive invite-only Banking Renaissance Retreat of the [Amsterdam Banking Forum](https://amsterdambankingforum.com/) with Brett King, IBM, McKinsey, 50 banks from 50 countries, Amsterdam
 
 **23-24.2.23**
 
@@ -432,7 +440,7 @@ Moderator at [Open Banking Forum](https://web.archive.org/web/20221127175946/htt
 
 **28.2.-1.3.23**
 
-[OpenX Middle East](https://www.openbanking-middleeast.com/), Riyadh  
+[OpenX Middle East](https://web.archive.org/web/20230124154129/https://www.openbanking-middleeast.com/), Riyadh  
 <img src="/assets/uploads/2023/01/riyadh.jpg" class="centre" loading="lazy" width="624" height="177">
 
 <img src="/assets/uploads/2023/01/me-speak-786x1024.jpg" loading="lazy" width="700" height="912">
@@ -503,8 +511,9 @@ Speaker at the [Open Finance World Congress](https://web.archive.org/web/2021022
 
 **23-24.5.23**
 
-Chair of [Berlin Group annual conference on NetGenPSD2](https://www.bv-events.de/berlin-group-openfinance-conference), Frankfurt  
+Chair of [Berlin Group annual conference on NetGenPSD2](https://web.archive.org/web/20230610153907/https://www.bv-events.de/berlin-group-openfinance-conference), Frankfurt  
 <img src="/assets/uploads/2026/12/berlin-group-conference-2023.jpg" alt="Berlin Group Open Finance Conference 2023, conference moderator" loading="lazy" width="600" height="315">  
+
 [LinkedIn](https://www.linkedin.com/posts/berlin-group-openfinance_standwithukraine-openbanking-openfinance-activity-7052285158179176449-fEUE/?utm_source=share&utm_medium=member_ios) promotion
 
 **13-14.6.23**
@@ -520,6 +529,7 @@ Headline speaker on “The Payment Revolution – Is streamlining the answer?”
 Panellist on “Open Banking – Did it deliver what was promised? ” at [Central Bank Payments Conference](https://events.currencyresearch.com/event/3e79b9b2-82b0-4ace-953f-56c51906ce9c/summary), Cape Town  
 <img src="/assets/uploads/2026/12/cr-central-bank-payments-conference-cape-town-2023.jpg" alt="Central Bank Payments Conference, Cape Town, June 2023" loading="lazy" width="300" height="300">  
 <img src="/assets/uploads/2023/06/ob-panel-sa-815x1024.jpg" loading="lazy" width="700" height="880">  
+
 [LinkedIn](https://www.linkedin.com/events/centralbankpaymentsconference7070376137847152641/comments/)
 
 **28-30.6.23**
@@ -539,6 +549,7 @@ Panellist at UK Finance webinar with their Digital Transformation Director, Phil
 
 Panellist on “Macro-economic ecosystem for a CBDC” at [CBDC Conference](http://www.cbdc-conference.com), Istanbul  
 <img src="/assets/uploads/2023/04/CBDC-Banner-Michael-Salmony-v237-300x300.jpg" loading="lazy" width="300" height="300">  
+
 [LinkedIn](https://www.linkedin.com/posts/cbdc-conference_cbdc-fintech-centralbank-activity-7054340374793789441-HGnf/?utm_source=share&utm_medium=member_ios) promotion as [world-class speaker](https://www.linkedin.com/posts/cbdc-conference_cbdc-fintech-centralbank-activity-7063910591643480064-EFI5/?utm_source=share&utm_medium=member_ios)  
 also Moderator of panel on “Cross-border payments with CBDC”  
 [Promotion by FinTech Istanbul](https://fintechistanbul.org/2023/09/18/istanbul-cbdc-alaninda-oncu-isimlere-ev-sahipligi-yapti/), “It should be noted that FinTech Istanbul Strategic Partner Dr. Michael Salmony presented the event. We were very pleased to see him in Istanbul.”  
@@ -571,6 +582,7 @@ Flown in for 6min [keynote](https://www.youtube.com/watch?v=6XFpVBKw7Mc&ab_chann
 “The keynote speaker will be Michael Salmony” [Oniki](https://www.linkedin.com/posts/ziyakiziltan_oniki-fintech-fintechistanbul-activity-7113614669302444032-G_n3?utm_source=share&utm_medium=member_ios),  
 [LinkedIn](https://www.linkedin.com/posts/onikinet_oniki-fintech-fintechistanbul-activity-7113179259967279105-_yM-?utm_source=share&utm_medium=member_desktop)  
 <img src="/assets/uploads/2023/09/social-media-image-300x300.jpeg" loading="lazy" width="300" height="300">  
+
 [Video](https://www.youtube.com/watch?v=GeVE9FTd-Ek&t=5925s&ab_channel=FinTechIstanbul) and [my bit](https://youtu.be/6XFpVBKw7Mc)
 
 **Nov 2023**
@@ -590,6 +602,7 @@ Keynote at 16th [NextGen Payments & RegTech Forum](https://www.qubevents.com/16t
 API Workshop on “Fintech & Commece – How will Fintech shape commerce in Africa?” at [FinTech Africa](https://www.linkedin.com/posts/theafricafintechforum_nextfintechforum2023-abidjan-nextfintechforum2023-activity-7114404801550917632-ueTV/?utm_source=share&utm_medium=member_ios)
 
 <img src="/assets/uploads/2023/11/Africa-2023-300x300.jpg" loading="lazy" width="300" height="300">  
+
 [LinkedIn](https://www.linkedin.com/posts/theafricafintechforum_speaker-next-fintech-forum-2023-activity-7128773907045584896-ZeZn?utm_source=share&utm_medium=member_desktop)
 
 **16-17.11.23**
@@ -600,6 +613,7 @@ Workshop on Monetising Open Finance at [Next FinTech Forum, Abidjan](https://www
 
 Co-creator of Transaction Innovation Forum, Tokyo, see [Programmes](/programmes/#b2b)  
 <img src="/assets/uploads/2026/12/tif-tokyo-2023.jpg" alt="Transaction Innovation Forum, Tokyo, 20th November 2023" loading="lazy" width="600" height="145">  
+
 Promoted by [me](https://www.linkedin.com/posts/activity-7120659145388646401-le1C?utm_source=share&utm_medium=member_desktop) on LinkedIn and by [FinTech Istanbul](https://fintechistanbul.org/2023/11/08/transaction-innovation-forum-20-kasimda-basliyor/) and their [summary](https://fintechistanbul.org/2023/11/20/fintech-istanbulun-medya-sponsoru-oldugu-tokyodaki-tif-2023te-one-cikanlar/)
 
 **24.11.23**
@@ -609,7 +623,6 @@ Keynote on CBDC at Electi Consulting, Limmasol, Cyprus
 **12.12.23**
 
 [“Open banking for B2B: Maximising data for corporates”](https://youtu.be/WLu5VbCPvws) panel on [B2B Open Banking](https://www.finextra.com/event-info/487/webinar---open-banking-for-b2b-maximising-data-for-corporates), as Payments Innovation Pioneer, organised by Isabel/Ponto, with BNY Mellon and [Finextra](https://www.finextra.com/event-info/487/webinar---open-banking-for-b2b-maximising-data-for-corporates?utm_medium=finx-event-listing)  
-[Linkedin](https://www.linkedin.com/posts/myponto_webinar-revolutionize-b2b-payments-with-activity-7132699354947055616-73YM/?utm_source=share&utm_medium=member_ios)  
 <img src="/assets/uploads/2023/12/1700568043725-300x157.jpeg" loading="lazy" width="300" height="157">
 
 **12-13.12.23**
@@ -628,7 +641,7 @@ Expert TED talk on “Open Banking, Open Finance, Open Everything” for Innovat
 
 **28.1.22**
 
-Jury on Open Banking at [e-Payment challenge](https://fairs.worldline.com/epayments-challenge/home.html), Worldline, Paris
+Jury on Open Banking at [e-Payment challenge](https://web.archive.org/web/20221208165753/https://fairs.worldline.com/epayments-challenge/home.html), Worldline, Paris
 
 [<img src="/assets/uploads/2022/01/WL-Hackathon-image-1024x514.png" class="centre" loading="lazy" width="700" height="351">](/assets/uploads/2022/01/WL-Hackathon-image.png)
 
@@ -648,12 +661,12 @@ Lecture on “Open Banks … Open Everything” at Ozyegin University, Graduate 
 
 **16.3.22**
 
-Keynote on “Experiences and Surprises in Global Open Finance” at [“MENA Open Finance Innovation Forum”](https://aqmen365.com/mena-open-finance-innovation-forum/), which gathers the finest open finance leaders, CIOs & CISOs and key influencers, Middle East
+Keynote on “Experiences and Surprises in Global Open Finance” at [“MENA Open Finance Innovation Forum”](https://web.archive.org/web/20220123180212/https://aqmen365.com/mena-open-finance-innovation-forum/), which gathers the finest open finance leaders, CIOs & CISOs and key influencers, Middle East
 
-[See the post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:6909727237063757824/)
 
   
 <img src="/assets/uploads/2022/03/ALL-SPK-Banner-1200x628-Mena_OpenFinance-10Mar2022-1024x536.png" loading="lazy" width="700" height="366">  
+
 [Interview and clip](https://aqmen365.com/mena-open-finance-innovation-forum/open-finance-a-game-changer-for-the-financial-services-industry/)
 
 </p>
@@ -686,13 +699,13 @@ Keynote “Challenges for Challengers” at [EACHA 9th Annual Payment Forum](htt
 
 **16.5.22**
 
-Lecturer on “Open Finance, Open Everything – A Global Perspective” at [Saïd Business School, University of Oxford AI in Fintech and Open Banking Programme](https://bit.ly/OXFAIF22), Oxford
+Lecturer on “Open Finance, Open Everything – A Global Perspective” at Saïd Business School, University of Oxford AI in Fintech and Open Banking Programme, Oxford
 
 <img src="/assets/uploads/2022/03/Oxford.png" class="centre" loading="lazy" width="1016" height="536" alt="Oxford lecturer">
 
 <img src="/assets/uploads/2021/11/Twitter-Image-Oxford-AI-in-Fintech-and-Open-Banking.png" class="centre" loading="lazy" width="1024" height="512">
 
-[LinkedIn](https://www.linkedin.com/posts/oxfordfls_join-our-cloud-hd-video-meeting-activity-6931892078821941249-76f2/?utm_source=linkedin_share&utm_medium=ios_app) promotion by Oxford Fintech & Legaltech Society
+LinkedIn promotion by Oxford Fintech & Legaltech Society
 
 **2.6.22**
 
@@ -736,6 +749,7 @@ Panel on “The Role of Paytech in Embedded Finance” and Workshop leader on CB
 
 [Innovation Masterclass and Panel](https://www.qubevents.com/nextgen-santo-domingo) with many Crypto-fans, QUBE, Santo Domingo  
 <img src="/assets/uploads/2022/07/1656664383490.jpg" loading="lazy" width="800" height="450">  
+
 [LinkedIn](https://www.linkedin.com/posts/nextgen-payments-forum-2016_payments-regtech-forum-activity-6948554056692867072--Ekd/?utm_source=linkedin_share&utm_medium=ios_app)  
 
 [See the post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:6959873821390581762/)
@@ -743,6 +757,7 @@ Panel on “The Role of Paytech in Embedded Finance” and Workshop leader on CB
   
 also leading “The Next Generation of Banking” panel with “Key Market Development in Digital Financial Services” on  at the [Global Forum on “The Future of Money” with the Minister of Finance of the Dominican Republic, the former president of the Dominican Republic, the Executive Director of the Global Foundation for Democracy and Development](https://www.globalfoundationdd.org/), in a forum to bring together the main authorities of the public and private, academic, diplomatic and social sectors  
 <img src="/assets/uploads/2022/07/IMG_7237.jpg" loading="lazy" width="1242" height="699">[Letter from President](/assets/uploads/2022/08/Letter-from-President.pdf) Leonel Fernández, President of Santo Domingo ​“….excellent …very well received by the audience.  
+
 A number of the attendees commented on how your presentation was **exceptionally interesting and offered compelling information and arguments, based on your vast knowledge and experience**”
 
 </p>
@@ -750,12 +765,12 @@ A number of the attendees commented on how your presentation was **exceptionally
 **2.8.22**
 
 Speech on [“Open Finance, Open Banking, Open Everything – experiences on the best of breed around the world”](https://web.archive.org/web/20220926135415/https://informaconnect.com/finovate-middle-east/speakers/michael-salmony-1/) with Saudi British Bank etc at [FinovateEdge Middle East](https://informaconnect.com/finovate-middle-east/)  
-[LinkedIn](https://www.linkedin.com/posts/jazwasson_book-now-finovate-edge-middle-east-activity-6957294840472551424-eab2/?utm_source=linkedin_share&utm_medium=ios_app)
 
 **29-31.8.22**
 
 “CBDC: What are we trying to achieve?”/”Wird die Eierlegendewollmilchsau fliegen?”/”Do we need another Dollar, another Pound, another Euro … ?” at [CBDC Conference](https://cbdc-conference.com/), Frankfurt  
 <img src="/assets/uploads/2022/07/CBDC-Conference-banner-Panel-Session-Objectives-CBDC.jpg" loading="lazy" width="1280" height="720">  
+
 [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:6927889729208127488/), [LinkedIn](https://www.linkedin.com/posts/beat-attinger-b7a1906_cbdc-defi-digitalcurrency-activity-6956152275404779520-kLd_/?utm_source=linkedin_share&utm_medium=ios_app)
 
 **6-7.9.22**
@@ -786,8 +801,9 @@ Fireside chat at Africa New Finance Forum on how banks and fintechs work togethe
 **3.11.22**
 
 Invited to give speech on “CBDC – The Future of Money  
-Why do we need another Euro, another Dollar, another Lira, … ?” under Web3 at [Istanbul Tech Week](https://istanbultechweek.com/program/), promoted on [Instagram](https://www.instagram.com/p/CjaeFJfo19w/?igshid=YmMyMTA2M2Y=)**,** [Lin](https://www.linkedin.com/posts/istanbultechweek_itw2022-activity-6984138315063025664-Iocy?utm_source=share&utm_medium=member_ios)[kedIn](https://www.linkedin.com/posts/istanbultechweek_itw2022-activity-6984138315063025664-Iocy?utm_source=share&utm_medium=member_ios), [LinkedIn](https://www.linkedin.com/posts/ebruayan_webinar-teknoloji-tech-activity-6983398996543180802-1iFZ?utm_source=share&utm_medium=member_ios)  
+Why do we need another Euro, another Dollar, another Lira, … ?” under Web3 at [Istanbul Tech Week](https://web.archive.org/web/20260118104847/https://istanbultechweek.com/program/), promoted on [Instagram](https://www.instagram.com/p/CjaeFJfo19w/?igshid=YmMyMTA2M2Y=)**,** [Lin](https://www.linkedin.com/posts/istanbultechweek_itw2022-activity-6984138315063025664-Iocy?utm_source=share&utm_medium=member_ios)[kedIn](https://www.linkedin.com/posts/istanbultechweek_itw2022-activity-6984138315063025664-Iocy?utm_source=share&utm_medium=member_ios), [LinkedIn](https://www.linkedin.com/posts/ebruayan_webinar-teknoloji-tech-activity-6983398996543180802-1iFZ?utm_source=share&utm_medium=member_ios)  
 <img src="/assets/uploads/2022/10/IMG_8344-300x235.jpg" loading="lazy" width="300" height="235">  
+
 view my [teaser on Instagram](https://www.instagram.com/stories/istanbultechweek/2946712706668853534/) and on [LinkedIn](https://www.linkedin.com/posts/istanbultechweek_itw2022-activity-6986268708738379776-Bv-P/?utm_source=share&utm_medium=member_ios)  
 result snapshot on [LinkedIn](https://www.linkedin.com/posts/fintechistanbul_cbdc-stablecoin-activity-6993926854923431936-fOb3/?utm_source=share&utm_medium=member_ios)
 
@@ -801,7 +817,7 @@ Invited as Chair of [MENA Paytech Summit](https://informaconnect.com/mena-paytec
 
 **7-8.11.22**
 
-Opening day keynote TED talk on “From Finance-TPPs (Fintechs) to Everything-TPPs” at [OpenX](https://www.openxcongress.com/), London  
+Opening day keynote TED talk on “From Finance-TPPs (Fintechs) to Everything-TPPs” at [OpenX](https://web.archive.org/web/20220930161738/https://www.openxcongress.com/), London  
 <img src="/assets/uploads/2026/12/openx-london-2022.jpg" alt="OpenX, Fishmongers’ Hall, London" loading="lazy" width="600" height="314">  
   
 
@@ -927,6 +943,7 @@ Invited by Mobey Forum to chair panel on [“What Central Bank Digital Currencie
 
 “The – sometimes surprising – benefits of Open Banking, Open Finance and beyond” at [APIdays global](https://www.apidays.global/singapore/), Singapore  
 <img src="/assets/uploads/2026/12/apidays-singapore-2021.jpg" alt="apidays LIVE Singapore, April 2021" loading="lazy" width="600" height="312">  
+
 [YouTube](https://youtu.be/08kk-SEgZbU), [Twitter](https://twitter.com/APIdaysGlobal/status/1382083218506194957), [Facebook](https://www.facebook.com/APIdays/posts/4201257836585007), [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:6787850844709773313),  [Instagram](https://www.instagram.com/p/CNn2o9Dht5T/?utm_source=ig_web_copy_link)
 
 **11.5.21**
@@ -979,7 +996,7 @@ Video on European Open Banking within the Oxford AI in Fintech and Open Banking 
 
 **30.9.21**
 
-“Reviewing the Policy aims of PSD2/SCA” at annual [PSD2 & Customer Authentication Summit](https://psd2casummit.com/) with banks, regulators, standard bodies, selected FinTechs who are looking to stay ahead of the curve
+“Reviewing the Policy aims of PSD2/SCA” at annual [PSD2 & Customer Authentication Summit](https://web.archive.org/web/20250406161110/https://psd2casummit.com/) with banks, regulators, standard bodies, selected FinTechs who are looking to stay ahead of the curve
 
 **Oct/Nov/Dec**
 
@@ -1006,7 +1023,7 @@ Promoted on [LinkedIn](https://www.linkedin.com/posts/laura-boffi-31329a17_world
 
 **4.11.21**
 
-Istanbul Tech Week Fireside chat with CIO/COO AKBANK and ex BKM Executive on [“The Fintech Agenda of the World”](https://istanbultechweek.com/schedule/program/)**[,](/assets/uploads/2021/10/Istanbul-Tech-Week-Sal-Visuals.jpg)** [LinkedIn](https://www.linkedin.com/posts/istanbultechweek_teknoloji-fintech-phd-activity-6861959345123454976-N8vs) **[<img src="/assets/uploads/2021/11/fti-akbank-1024x581.png" class="centre" loading="lazy" width="700" height="397">](/assets/uploads/2021/11/fti-akbank.png)**[video](https://www.youtube.com/watch?v=PkenYEBeP00&ab_channel=IstanbulTechWeek)[<img src="/assets/uploads/2021/12/fintechwekk-istanbul-1.png" class="centre" loading="lazy" width="864" height="486">](/assets/uploads/2021/12/fintechwekk-istanbul-1.png)
+Istanbul Tech Week Fireside chat with CIO/COO AKBANK and ex BKM Executive on [“The Fintech Agenda of the World”](https://web.archive.org/web/20220521121834/https://istanbultechweek.com/schedule/program/)**[,](/assets/uploads/2021/10/Istanbul-Tech-Week-Sal-Visuals.jpg)** [LinkedIn](https://www.linkedin.com/posts/istanbultechweek_teknoloji-fintech-phd-activity-6861959345123454976-N8vs) **[<img src="/assets/uploads/2021/11/fti-akbank-1024x581.png" class="centre" loading="lazy" width="700" height="397">](/assets/uploads/2021/11/fti-akbank.png)**[video](https://www.youtube.com/watch?v=PkenYEBeP00&ab_channel=IstanbulTechWeek)[<img src="/assets/uploads/2021/12/fintechwekk-istanbul-1.png" class="centre" loading="lazy" width="864" height="486">](/assets/uploads/2021/12/fintechwekk-istanbul-1.png)
 
 **4-5.11.21**
 
@@ -1018,7 +1035,7 @@ Panellist on [“Global Trends in New Payment Methods”](https://web.archive.or
 
 **23-24.11.21**
 
-Keynote Speaker on Open Banking at [Africa FinTech Forum ](https://africafintechforum.org/), and participant in panel on “State of the art across the world, opportunities and risks to anticipate how open banking can help to increase the financial inclusion”, Abidjan, Côte d’Ivoire
+Keynote Speaker on Open Banking at [Africa FinTech Forum ](https://web.archive.org/web/20210418232525/https://africafintechforum.org/), and participant in panel on “State of the art across the world, opportunities and risks to anticipate how open banking can help to increase the financial inclusion”, Abidjan, Côte d’Ivoire
 
 [<img src="/assets/uploads/2022/01/bba839e3-63b9-4d63-a923-8d900221add8.jpg" class="centre" loading="lazy" width="960" height="540">](/assets/uploads/2022/01/bba839e3-63b9-4d63-a923-8d900221add8.jpg)
 
@@ -1140,7 +1157,7 @@ Chaired panel on “[Data Governance](https://asiapaymentsconnect.com/data-gover
 
 **22.10.20**
 
-[GSMA event on Identity](https://www.gsma.com/identity/financial-services-community)
+[GSMA event on Identity](https://web.archive.org/web/20211102180238/https://www.gsma.com/identity/financial-services-community)
 
 **28.10.20**
 
@@ -1331,7 +1348,7 @@ at [PSE Merchant Acquiring](https://web.archive.org/web/20190922033144/https://p
 
 Chair of “The Journey to Open Finance: The International Picture” at Financial Data and Technology  
 Association [FDATA](https://fdata.global/) Global Open Data Finance Summit which brings together regulators, policymakers,  
-[thought leaders](https://fdata.global/summit/summit-2019/speakers/) from CMA, OBIE, ODI, Pay.UK, Plaid, FCA etc and firms from around the world to discuss the delivery of Open Finance, international collaboration on standards and the setting of the agenda for best practices across the ecosystem with the Central Banks of Japan, Russia and Brazil, Australian and Canadian regulators, European Commission, several key US agencies and more, Edinburgh
+[thought leaders](https://web.archive.org/web/20251017085604/https://fdata.global/summit/summit-2019/speakers/) from CMA, OBIE, ODI, Pay.UK, Plaid, FCA etc and firms from around the world to discuss the delivery of Open Finance, international collaboration on standards and the setting of the agenda for best practices across the ecosystem with the Central Banks of Japan, Russia and Brazil, Australian and Canadian regulators, European Commission, several key US agencies and more, Edinburgh
 
 **10.12.19**
 
@@ -1348,7 +1365,7 @@ at CSFI (Centre for the Study of Financial Innovation), a forum for debate and r
 
 Moderator of “Omnichannel” Panel  
 and Panelist at House of Finance discussion on “Chinese banking/payments” with Bundesbank  
-[Kartenforum](https://www.kartenforum.de/de/homepage.php), Frankfurt
+[Kartenforum](https://web.archive.org/web/20180830194048/https://www.kartenforum.de/de/homepage.php), Frankfurt
 
 > Michael Salmony [@eW_eu](https://twitter.com/eW_eu?ref_src=twsrc%5Etfw): [@Alipay](https://twitter.com/Alipay?ref_src=twsrc%5Etfw) und [@WeChatApp](https://twitter.com/WeChatApp?ref_src=twsrc%5Etfw) sind so erfolgreich, weil sie Ökosysteme für das ganze Leben bereitstellen und nicht nur einen „[\#Payment](https://twitter.com/hashtag/Payment?src=hash&ref_src=twsrc%5Etfw) Button“ [\#Kafo18](https://twitter.com/hashtag/Kafo18?src=hash&ref_src=twsrc%5Etfw) [pic.twitter.com/XeAdAEKniq](https://t.co/XeAdAEKniq)
 >
@@ -1404,7 +1421,7 @@ RegTech and Digital Finance Conference, Frankfurt
 **14-15.3.18**
 
 Keynote plenary panel on Identity on “Securing Transactions” at European Payments Summit, The Hague  
-[promoted](https://mailchi.mp/transactives/identity-needs-a-radical-rethink-pre-summit-security-masterclass-open-for-registration?e=844a0e9040) by Transactivies
+promoted by Transactivies
 
 **21-22.3.18**
 
@@ -1416,7 +1433,7 @@ Opening Keynote at [Payments SUMMIT 2018](https://web.archive.org/web/2018013111
 “Identity is bigger than Payments”  
 opening keynote speech at [IDnext](https://web.archive.org/web/20171218042656/http://www.idnext.eu:80/en/events/annual-idnext-2018/program/), Europe’s leading independent, interdisciplinary European conference on Digital Identity and chair of panels (with Eur Commission DG Connect, ABN, Ministry of Interior NL) on rethinking digital services/disruptive innovations, smart cities/smart and connected citizens, privacy in a digital world/guiding the future, Utrecht
 
-LinkedIn [promotion](https://www.linkedin.com/feed/update/activity:6356964577032445952/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-hero-21-check_update_cta&trkEmail=eml-email_mentions_individual_single_01-hero-21-check_update_cta-null-6rxge%7Ejc9k4qf6%7E25-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BmIEIrJRTQDe9he8DTeSSfw%3D%3D) and [again](https://www.linkedin.com/feed/update/activity:6376159955417919488/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-hero-21-check_update_cta&trkEmail=eml-email_mentions_individual_single_01-hero-21-check_update_cta-null-6rxge%7Ejed8w3w8%7Ei0-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BczOthPbETFyyU6UEQjBxXw%3D%3D), equensWordline [promotion](https://equensworldline.com/en/home/events.html), Worldline [promotion](https://web.archive.org/web/20191023072252/https://worldline.com/en/home/newsroom/events/idnext-2018.html)
+LinkedIn promotion and again, equensWordline [promotion](https://web.archive.org/web/20210918133446/https://equensworldline.com/en/home/events.html), Worldline [promotion](https://web.archive.org/web/20191023072252/https://worldline.com/en/home/newsroom/events/idnext-2018.html)
 
 **5-6.4.18**
 
@@ -1430,7 +1447,7 @@ at WSBI Innovation Workshop, Hong Kong
 **24-25.4.18**
 
 Identity (how PSD2 can help)  
-at [Tomorrow’s Transactions Forum](http://www.chyp.com/thought-leaders/tomorrows-transactions-forum/), Consult Hyperion, London
+at [Tomorrow’s Transactions Forum](https://web.archive.org/web/20190715231036/http://www.chyp.com/thought-leaders/tomorrows-transactions-forum/), Consult Hyperion, London
 
 **17.5.18**
 
@@ -1458,7 +1475,7 @@ Russian [Facebook post](https://www.facebook.com/dostov.victor/posts/10209357034
 **21-24.5.18**
 
 “Changing Banking and Payments Models”  
-[xCEED](https://www.xceedconference.com/) top FinTech Conference for CEE with over 200 delegates from 14 eastern-European countries, Belgrade, Serbia  
+[xCEED](https://web.archive.org/web/20260616210917/https://www.xceedconference.com/) top FinTech Conference for CEE with over 200 delegates from 14 eastern-European countries, Belgrade, Serbia  
 then invited to reception at the Elsie Inglis House the Residence of the British Ambassador in Belgrade hosted by Ms Tracy Gallagher, the British Chargé d’Affaires
 
 promoted on LinkedIn as Fintech’s Finest.
@@ -1542,7 +1559,7 @@ Central Bank Forum [Finopolis](http://finopolis.ru/en/), FORUM OF INNOVATIVE FIN
 **25-26.10.18**
 
 “The Convergence of Open Banking Initiatives and PSD2”  
-Keynote and panel moderator in [“Data Protection and Open Banking: Experiences and Expectations”](https://www.dataexpectations.com/) with representatives from the European Commission, businesses, banks, SMEs, vendors and consumer associations as part of the 40th International Conference of Data Protection and Privacy Commissioners ([ICDPPC](https://icdppc.org/)), Brussels.  
+Keynote and panel moderator in [“Data Protection and Open Banking: Experiences and Expectations”](https://www.dataexpectations.com/) with representatives from the European Commission, businesses, banks, SMEs, vendors and consumer associations as part of the 40th International Conference of Data Protection and Privacy Commissioners ([ICDPPC](https://web.archive.org/web/20190618055524/https://icdppc.org/)), Brussels.  
 [blogged](https://www.pelicancrossing.net/netwars/2018/12/opening_the_source.html) (wrongly) about my comments on Open Access
 
 **14.11.18**
@@ -1552,7 +1569,7 @@ panel with board members Landesbank Hessen, Bundesbank, Ministry of Finance, Bea
 
 **14/15.11 & 7.12.18**
 
-“super expert level” moderator of [Berlin Group NextGenPSD2](https://xs2a-inpractice.eu/) conferences  
+“super expert level” moderator of [Berlin Group NextGenPSD2](https://web.archive.org/web/20240915012251/https://xs2a-inpractice.eu/) conferences  
 with EBA European Banking Authority, ECB European Central Bank (Marc Bayle, Director General DG Market Infrastructure & Payments), and top officials from EC European Commission. Broad European and international audience of market supply-side (banks, banking/payment associations, payment schemes and interbank processors) and demand-side (i.a. FinTechs, TPPs, consumer organisations, IT solution providers), run by Berlin Group – by far the largest standardisations initiative on PSD2, Deutsche Bank Berlin & Sociéte Generale Paris
 
 **27.11.18**
@@ -1653,7 +1670,7 @@ at Mobey Forum annual plenary event on “Democratization of Finance”, Edinbur
 
 “The business potential of PSD2 … and what to do about it”  
 plenary speech under “Bank Revolution” at annual [“Toekomst van het Betalingsverkeer”](http://www.toekomstbetalingsverkeer.nl/) (Future of Payments) positioned before Amazon speaker for 300 industry representatives in the Netherlands, Amsterdam  
-[promoted](https://www.linkedin.com/feed/update/urn:li:activity:6278859950806560768/) on LinkedIn, official [video interview](https://www.youtube.com/watch?v=VVgnG0Uw-uI&feature=youtu.be), and [scripted video interview](http://www.toekomstbetalingsverkeer.nl/blog/betalingsverkeer/payment-sector-needs-security-provide-stable-future/?utm_source=email&utm_medium=email&utm_campaign=70368_c_nb_fin_eur_primair_wk42), and [another](https://www.youtube.com/watch?v=lWi_7ZVDbd8) unofficial one “PSD2 will change the world and unleash third party creativity in banking – interview Michael Salmony” also with [blog](http://zelfsturing.it/psd2-will-change-the-world-and-unleash-third-party-creativity-banking-and-payments/) about the talk
+[promoted](https://www.linkedin.com/feed/update/urn:li:activity:6278859950806560768/) on LinkedIn, official [video interview](https://www.youtube.com/watch?v=VVgnG0Uw-uI&feature=youtu.be), and scripted video interview, and [another](https://www.youtube.com/watch?v=lWi_7ZVDbd8) unofficial one “PSD2 will change the world and unleash third party creativity in banking – interview Michael Salmony” also with [blog](http://zelfsturing.it/psd2-will-change-the-world-and-unleash-third-party-creativity-banking-and-payments/) about the talk
 
 **11.7.17**
 
@@ -1752,7 +1769,7 @@ at [RegTech World 2017](https://www.kuppingercole.com/events/regtech2017) with f
 **13.12.17**
 
 Flown in at organisers’ expense for two panels “Open Banking: The New Frontiers” and “Australia in the context of Global Developments” at “Towards a new world of payments” inaugural [Australian Payments Summit](http://www.australianpaymentsummit.com/?mc_cid=dc6726d552&mc_eid=844a0e9040)for Oceania, with Governor of the Reserve Bank of Australia, General Manager National Australia Bank etc, Sydney  
-citing Salmony in [Asia Retail](http://retailasiaonline.com/wp-content/uploads/2017/11/RA_Oct-Nov2017.pdf) (p.69), highlights [article](http://paymentsconsulting.com/news/inaugural-australian-payments-summit-2017-recap), [featured](https://www.linkedin.com/feed/update/urn:li:activity:6344642322734678016) in LinkedIn and after interview in Payments Consulting Network, [panel](https://www.linkedin.com/feed/update/activity:6346620864208957440/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-mentions_individual-25-update&trkEmail=eml-email_mentions_individual_single_01-mentions_individual-25-update-null-6rxge%7Ejb4rv0zx%7Emc-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BKYmIFWbnQ%2FytRjLjzXEzrA%3D%3D) impression,[Australia can learn from Europe](https://www.linkedin.com/feed/update/activity:6346578998398713858/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-mentions_individual-23-update&trkEmail=eml-email_mentions_individual_single_01-mentions_individual-23-update-null-6rxge%7Ejb4lwrat%7Eo3-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BJP%2B1hhMXRhWB4B2BkgTizQ%3D%3D), [fantastic](https://www.linkedin.com/feed/update/activity:6346519694987628544/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-mentions_individual-25-update&trkEmail=eml-email_mentions_individual_single_01-mentions_individual-25-update-null-6rxge%7Ejb4diy1i%7Eql-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BIfMhOY2FT3CpIIz%2Fi9kg3A%3D%3D) panel, [Australia compared to Europe/UK, India, Korea](https://twitter.com/advisoryst/status/940811354130313218?s=17), and [again](https://mobile.twitter.com/TaleenShamlian/status/940812047150977024), [not standards but business rules](https://mobile.twitter.com/naddison/status/940816548599607296), [EU fed up with banks](https://mobile.twitter.com/victoriajane/status/940735169761132544), [banks not ambitious enough](https://mobile.twitter.com/victoriajane/status/940736150355853312) in Open Banking, [policy should be principle based](https://mobile.twitter.com/victoriajane/status/940740623228739584), etc
+citing Salmony in Asia Retail (p.69), highlights [article](http://paymentsconsulting.com/news/inaugural-australian-payments-summit-2017-recap), [featured](https://www.linkedin.com/feed/update/urn:li:activity:6344642322734678016) in LinkedIn and after interview in Payments Consulting Network, [panel](https://www.linkedin.com/feed/update/activity:6346620864208957440/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-mentions_individual-25-update&trkEmail=eml-email_mentions_individual_single_01-mentions_individual-25-update-null-6rxge%7Ejb4rv0zx%7Emc-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BKYmIFWbnQ%2FytRjLjzXEzrA%3D%3D) impression,[Australia can learn from Europe](https://www.linkedin.com/feed/update/activity:6346578998398713858/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-mentions_individual-23-update&trkEmail=eml-email_mentions_individual_single_01-mentions_individual-23-update-null-6rxge%7Ejb4lwrat%7Eo3-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BJP%2B1hhMXRhWB4B2BkgTizQ%3D%3D), [fantastic](https://www.linkedin.com/feed/update/activity:6346519694987628544/?midToken=AQEWzvHWl_3EBg&trk=eml-email_mentions_individual_single_01-mentions_individual-25-update&trkEmail=eml-email_mentions_individual_single_01-mentions_individual-25-update-null-6rxge%7Ejb4diy1i%7Eql-null-neptune%2Ffeed%2Eupdate&lipi=urn%3Ali%3Apage%3Aemail_email_mentions_individual_single_01%3BIfMhOY2FT3CpIIz%2Fi9kg3A%3D%3D) panel, [Australia compared to Europe/UK, India, Korea](https://twitter.com/advisoryst/status/940811354130313218?s=17), and [again](https://mobile.twitter.com/TaleenShamlian/status/940812047150977024), [not standards but business rules](https://mobile.twitter.com/naddison/status/940816548599607296), [EU fed up with banks](https://mobile.twitter.com/victoriajane/status/940735169761132544), [banks not ambitious enough](https://mobile.twitter.com/victoriajane/status/940736150355853312) in Open Banking, [policy should be principle based](https://mobile.twitter.com/victoriajane/status/940740623228739584), etc
 
 ## 2016
 
@@ -1865,7 +1882,7 @@ at ECB Stakeholder meeting on payment initiation services with bank associations
 **12.-13.10.16**
 
 “Debunking Blockchain”  
-at [Global Payments Summit](http://www.transactives.com/onpayments/GlobalPaymentSummit/Event.aspx), Singapore
+at [Global Payments Summit](https://web.archive.org/web/20160703110829/http://www.transactives.com/onpayments/GlobalPaymentSummit/Event.aspx), Singapore
 
 **20.10.16**
 
@@ -1964,7 +1981,7 @@ Panel with IKEA, Mastercard, PayPal and Deutsche Bank at Payments International/
 **18.3.15**
 
 “The most professional and business-oriented sector in payments” (it’s Cybercrime)  
-at [Tomorrow’s Transactions Forum](http://www.chyp.com/tomorrows-transactions/forum-2014), London
+at [Tomorrow’s Transactions Forum](https://web.archive.org/web/20150429025717/http://www.chyp.com/tomorrows-transactions/forum-2014), London
 
 **23.3.16**
 
@@ -2024,7 +2041,7 @@ personal invitation by European Central Bank Head Market Integration Division, D
 **30.6.15**
 
 Anwendung von Instant Payments – was hat der Nutzer davon ?  
-ibi Seminar [“Instant Payments: eine Revolution im Zahlungsverkehr”](http://www.ibi.de/1408-ibi-seminar-instant-payments-eine-neue-revolution-im-zah-lungsverkehr.html), Frankfurt
+ibi Seminar [“Instant Payments: eine Revolution im Zahlungsverkehr”](https://web.archive.org/web/20161204112548/http://www.ibi.de/1408-ibi-seminar-instant-payments-eine-neue-revolution-im-zah-lungsverkehr.html), Frankfurt
 
 **1.9.15**
 
@@ -2049,7 +2066,7 @@ by recommendation/invitation of EPC Director General to be held in Ljubljana, Sl
 
 “Mobile P2P payments in Europe and beyond – is harmonization just a dream?”  
 Fourth Annual Mobey Day, with 250+ delegates from the digital finance industry, hosted by CaixaBank, Barcelona  
-[tweeted](https://twitter.com/MobeyForum/status/646631486523895808?t=1&cn=bWVudGlvbg%3D%3D&sig=ae068bdd79305448c098936e7b8d4c6d68c7f52b&al=1&refsrc=email&iid=8e76da685ecb45ab8c1c0e9b4b3e16d6&autoactions=1443003935&uid=28813348&nid=4+1264) about, and [again](https://mobile.twitter.com/senordlund/status/654239719430189056?p=v), and [again](https://mobile.twitter.com/SurfiSteve/status/654247551785402369), and [again](https://mobile.twitter.com/kuyara/status/654245144246493184), and [again](https://mobile.twitter.com/harishankar86/status/654243903701446656), and [again](https://mobile.twitter.com/dgwbirch/status/654243495272665088), and[again](https://mobile.twitter.com/hachilipu/status/654243208084496384), and [again](https://mobile.twitter.com/mateeizenberger/status/654243050638733312), and [again](https://mobile.twitter.com/MobeyForum/status/654243006183276544), and [again](https://mobile.twitter.com/dgwbirch/status/654242840978038784), and [again](https://mobile.twitter.com/hachilipu/status/654242774624169985), and [again](https://mobile.twitter.com/ville_s/status/654241872320311296), and [again](https://mobile.twitter.com/dgwbirch/status/654241345515745284), and[again](https://mobile.twitter.com/hachilipu/status/654240935719649280), and [again](https://mobile.twitter.com/dgwbirch/status/654240795554414592), and [again](https://mobile.twitter.com/ThePaypers/status/654238528423989248), and [again](https://mobile.twitter.com/harishankar86/status/654238521268510720), and [again](https://mobile.twitter.com/hachilipu/status/654238515828518912)…
+[tweeted](https://twitter.com/MobeyForum/status/646631486523895808?t=1&cn=bWVudGlvbg%3D%3D&sig=ae068bdd79305448c098936e7b8d4c6d68c7f52b&al=1&refsrc=email&iid=8e76da685ecb45ab8c1c0e9b4b3e16d6&autoactions=1443003935&uid=28813348&nid=4+1264) about, and [again](https://mobile.twitter.com/SurfiSteve/status/654247551785402369), and [again](https://mobile.twitter.com/kuyara/status/654245144246493184), and [again](https://mobile.twitter.com/harishankar86/status/654243903701446656), and [again](https://mobile.twitter.com/dgwbirch/status/654243495272665088), and[again](https://mobile.twitter.com/hachilipu/status/654243208084496384), and [again](https://mobile.twitter.com/MobeyForum/status/654243006183276544), and [again](https://mobile.twitter.com/dgwbirch/status/654242840978038784), and [again](https://mobile.twitter.com/hachilipu/status/654242774624169985), and [again](https://mobile.twitter.com/ville_s/status/654241872320311296), and [again](https://mobile.twitter.com/dgwbirch/status/654241345515745284), and[again](https://mobile.twitter.com/hachilipu/status/654240935719649280), and [again](https://mobile.twitter.com/dgwbirch/status/654240795554414592), and [again](https://mobile.twitter.com/ThePaypers/status/654238528423989248), and [again](https://mobile.twitter.com/harishankar86/status/654238521268510720), and [again](https://mobile.twitter.com/hachilipu/status/654238515828518912)…
 
 **4-5.11.15**
 
@@ -2074,7 +2091,7 @@ Podiumsdiskussion The Future of Cash Management, Verband Deutscher Treasurer, Fr
 **1.12.15**
 
 PSD2 – Pending Challenges and Hidden Opportunities  
-at [European Payments Regulations](http://www.icbi-events.com/event/single-euro-payments-area-event) conference with DG FISMA, PSR, ECB, EBA EPCBank of England etc, London
+at European Payments Regulations conference with DG FISMA, PSR, ECB, EBA EPCBank of England etc, London
 
 **10-11.12.15**
 
@@ -2082,7 +2099,7 @@ at [European Payments Regulations](http://www.icbi-events.com/event/single-euro-
 
 **16.12.15**
 
-[“Blockchain technology for payments: a real game changer or a short-lived illusion?”](http://www.europeanpaymentscouncil.eu/index.cfm/newsletter/article/?articles_uuid=F9B5D02B-5056-B741-DB2A2784926CB3F8&utm_source=em_epc_newsletter&utm_medium=email&utm_campaign=issue29)  
+“Blockchain technology for payments: a real game changer or a short-lived illusion?”  
 by personal invitation of EPC General Director, EPC General Assembly (i.e. all European banks) Business Session, with BCG, Central Bank Banco de España, Mark Buitenhek Global Head Transaction Services of ING etc, Brussels
 
 > Blockchain debate at the EPC with [@Equens](https://twitter.com/Equens?ref_src=twsrc%5Etfw) ‘s Michael [@salmony](https://twitter.com/salmony?ref_src=twsrc%5Etfw) on the panel – read the report <https://t.co/Xky35jfMoK>
@@ -2114,7 +2131,7 @@ Vortrag vor BVR EPC E-M-Payments ad hoc team, Berlin
 **12.3.14**
 
 PSDII & Access to the Account Expert Session  
-with European Commission (DG Comp, DG Markt), ECB etc at [EPCA Payment Summit](http://www.transactives.com/onpayments/epcasummit/Program.aspx), Brussels, Belgium  
+with European Commission (DG Comp, DG Markt), ECB etc at [EPCA Payment Summit](https://web.archive.org/web/20150923095423/http://www.transactives.com/onpayments/epcasummit/Program.aspx), Brussels, Belgium  
 Quoted twice in video interviews
 
 **13.-14.3.14**
@@ -2125,12 +2142,12 @@ Moderator of Innovation Day and talk on Access to Accounts, Stockholm, Sweden
 **19.3.14**
 
 “Paradigm Change in Payments – Open Payments to Third Parties”  
-at [“Tomorrow’s Transactions” Forum](http://www.chyp.com/tomorrows-transactions/agenda-2014), London
+at [“Tomorrow’s Transactions” Forum](https://web.archive.org/web/20150425062507/http://www.chyp.com/tomorrows-transactions/agenda-2014), London
 
 **20.3.14**
 
 “Auswirkungen auf die Geschäftsstrategie durch die PSD2” in “Strategische Auswirkungen auf den Zahlungsverkehr” im Track “Finanzinnovationen” und Abschluss-Plenums-Podiumsdiskussion  
-at Premium Conference on Innovations in the Banking Industry (CIBI) on [“Eine neue Welle von Innovationen bei Finanzdienstleistern”](http://www.ibi.de/images/Aktuelles/Informationsbrosch%C3%BCre_CIBI_2014.pdf), Munich
+at Premium Conference on Innovations in the Banking Industry (CIBI) on [“Eine neue Welle von Innovationen bei Finanzdienstleistern”](https://web.archive.org/web/20141016063055/http://www.ibi.de/images/Aktuelles/Informationsbrosch%C3%BCre_CIBI_2014.pdf), Munich
 
 **1.-4.4.14**
 
@@ -2161,7 +2178,7 @@ at Equens BoD and Top Management meeting, Utrecht, NL
 
 Keynote “PSD2: Liberalisation of Payments through Regulation”  
 and Moderation of Workshop on “Die Zukunft der Karte – Das richtige Zahlungssystem für ‘digital natives’”  
-at [PayComm Meets Europe](http://www.paycomm.de/en/pub/public_area/paycomm_conference.php) Conference, Stromberg. Much [tweeted](https://twitter.com/dgwbirch/status/474815310307266560?refsrc=email) about and extensively [blogged](http://tomorrowstransactions.com/2014/07/api-blast-part-2-ecb-eba-and-dag/) about – “the best talk of the event”, “the best slide ever”
+at [PayComm Meets Europe](https://web.archive.org/web/20161006161500/http://www.paycomm.de/en/pub/public_area/paycomm_conference.php) Conference, Stromberg. Much [tweeted](https://twitter.com/dgwbirch/status/474815310307266560?refsrc=email) about and extensively [blogged](http://tomorrowstransactions.com/2014/07/api-blast-part-2-ecb-eba-and-dag/) about – “the best talk of the event”, “the best slide ever”
 
 **6.14**
 
@@ -2195,7 +2212,7 @@ IPFA General Meeting with international central banks, Federal Reserve Bank, Bos
 
 **16.10.14**
 
-“Letting the hordes in: third parties to have access to your bank account thanks to PSD2” at the Worshipful Company of Pewterers, Pewterers’ Hall, by [Financial Services Club,](http://www.fsclub.co.uk/events-focus.cfm?id=421) London
+“Letting the hordes in: third parties to have access to your bank account thanks to PSD2” at the Worshipful Company of Pewterers, Pewterers’ Hall, by [Financial Services Club,](https://web.archive.org/web/20160804214809/http://www.fsclub.co.uk/events-focus.cfm?id=421) London
 
 **28.10.14** “On the most business oriented, most innovative sector in Banking” at Equens BoD Meeting, Utrecht
 
@@ -2231,11 +2248,11 @@ at BVR Fachrat Zahlungsverkehr
 **22.3.13**
 
 “Neuentwicklungen im Zahlungsverkehr – welche Innovationen bringen Mehrwert?”  
-[Euroforum](http://www.iir.de/produkt.aspx?pnr=P2500366) Seminar “Zahlungsverkehr: Produkte Infrastrukturen Prozesse SEPA”, Frankfurt a. M.
+Euroforum Seminar “Zahlungsverkehr: Produkte Infrastrukturen Prozesse SEPA”, Frankfurt a. M.
 
 **20-22.3.13**
 
-“Transactions: where should we go from here. Open your Mind, Open Payments” Keynote Closing Plenary Speech at [EPCA](http://www.transactives.com/onpayments/epcasummit/Event.aspx) Payment Summit bringing together top professionals and thought leaders from all over the world, Egmont Palace, Brussels. See [video interview](http://vimeo.com/62737180)
+“Transactions: where should we go from here. Open your Mind, Open Payments” Keynote Closing Plenary Speech at [EPCA](https://web.archive.org/web/20150916043441/http://www.transactives.com/onpayments/epcasummit/Event.aspx) Payment Summit bringing together top professionals and thought leaders from all over the world, Egmont Palace, Brussels. See [video interview](http://vimeo.com/62737180)
 
 **8.4.13**
 
@@ -2254,7 +2271,7 @@ Initiation, moderation and talk with industry thought leaders, Utrecht
 **6-7.6.13**
 
 “Why Regulations is a good thing”  
-closing speech at [PayComm](http://www.paycomm.de/en/pub/public_area/paycomm_conference.php) meets Europe, Wiesbaden
+closing speech at [PayComm](https://web.archive.org/web/20161006161500/http://www.paycomm.de/en/pub/public_area/paycomm_conference.php) meets Europe, Wiesbaden
 
 **6.6.13**
 
@@ -2262,8 +2279,8 @@ For EPC Chairman: “The SEPA Project Europe”
 
 **7.6.13**
 
-Moderator of Workshop “Leapfrogging Opportunities – taking advantage of having no payment legacy” and Keynote [“Europe’s Leapfrog – Jumping Ahead with “Access to the Account””](http://www.transactives.com/onpayments/GlobalPaymentSummit/News/tabid/1173/YearMonth/201304/ItemID/253/Title/EuropesLeapfrogOpeninguppayment/Default.aspx)  
-at [Global Payment Summit](http://www.transactives.com/onpayments/GlobalPaymentSummit/Event.aspx) Bridging Global Strategic Developments in Payments, Singapore with Worldbank, Gartner, Microsoft, McKinsey, Citi Bank etc, Singapore. See pre-summit [video interview](http://vimeo.com/63513812) and post-summit opening statements at [“Strategic Trends identified at Global Payment Summit”](https://web.archive.org/web/20160923053513/http://blog.payvision.com:80/strategic-trends-identified-global-payment-summit/) video and report
+Moderator of Workshop “Leapfrogging Opportunities – taking advantage of having no payment legacy” and Keynote “Europe’s Leapfrog – Jumping Ahead with “Access to the Account””  
+at [Global Payment Summit](https://web.archive.org/web/20160703110829/http://www.transactives.com/onpayments/GlobalPaymentSummit/Event.aspx) Bridging Global Strategic Developments in Payments, Singapore with Worldbank, Gartner, Microsoft, McKinsey, Citi Bank etc, Singapore. See pre-summit [video interview](http://vimeo.com/63513812) and post-summit opening statements at [“Strategic Trends identified at Global Payment Summit”](https://web.archive.org/web/20160923053513/http://blog.payvision.com:80/strategic-trends-identified-global-payment-summit/) video and report
 
 **18.6.13**
 
@@ -2288,19 +2305,19 @@ Capgemini Payments Community of consultants, Worldwide Live Meeting
 **29.8.13**
 
 “Cross-Industry View on Open (Payment) Systems”  
-as “Industry Strategist” at [“Access to Account”](http://www.innopay.com/xs2a-day) day, Innopay, Brussels  
-[cited](http://innopay.com/content/PSD2-Imperatives-to-realize-Access-to-payment-account-XS2A) in Innopay blog
+as “Industry Strategist” at [“Access to Account”](https://web.archive.org/web/20140213105735/http://www.innopay.com/xs2a-day) day, Innopay, Brussels  
+[cited](https://web.archive.org/web/20150107034723/http://innopay.com/content/PSD2-Imperatives-to-realize-Access-to-payment-account-XS2A) in Innopay blog
 
 **17.9.13**
 
 “Co-Regulation: The way forward for Market Infrastructures in Regulation” (via CEO)  
 Panel at World’s largest payment conference SIBOS, Dubai  
-quoted extensively in SWIFT media [etc](http://www.efinancialnews.com/story/2013-10-18/sibos-2013-market-infrastructure-coregulation?ea9c8a2de0ee111045601ab04d673622)
+quoted extensively in SWIFT media etc
 
 **26.9.13**
 
 “Neuentwicklungen im Zahlungsverkehr – welche Innovationen bringen Mehrwert?”  
-[Euroforum](http://www.iir.de/produkt.aspx?pnr=P2500394) Seminar “Zahlungsverkehr: Produkte Infrastrukturen Prozesse SEPA”, Frankfurt a. M.
+Euroforum Seminar “Zahlungsverkehr: Produkte Infrastrukturen Prozesse SEPA”, Frankfurt a. M.
 
 **30.10.13**
 
@@ -2329,11 +2346,11 @@ Zukunft von Mobile Payments Commerzbank Mittelstandsbank und weitere Führungskr
 
 **12.3.12**
 
-International Payments Summit [IPS](http://www.informaglobalevents.com/event/International-Payments-Summit), London  
+International Payments Summit [IPS](https://web.archive.org/web/20120615035734/http://www.informaglobalevents.com/event/International-Payments-Summit), London  
 • The Future of Money “Is it now time to get rid of cash?” with President Russian e-Money association  
 • Keynote opening speech (for CEO) “Reconsidering the traditional way of working in the payments market”  
 
-**18.4.12** “Infrastructure Convergence and Innovation” Expert Session “Are we becoming Over-Infrastructured?” at [11th International EPCA Summit](http://transactives.com/onpayments/epcasummit/Event.aspx)“Rethinking Transactions: Fostering Europe’s Digital Agenda” with EU Commissioner Neelie Kroes, Rita Wezenbeek (Head of DG Competition Unit, Payment Systems) etc, Rome
+**18.4.12** “Infrastructure Convergence and Innovation” Expert Session “Are we becoming Over-Infrastructured?” at [11th International EPCA Summit](https://web.archive.org/web/20150916043441/http://transactives.com/onpayments/epcasummit/Event.aspx)“Rethinking Transactions: Fostering Europe’s Digital Agenda” with EU Commissioner Neelie Kroes, Rita Wezenbeek (Head of DG Competition Unit, Payment Systems) etc, Rome
 
 **26.-27.4.12**
 
@@ -2343,7 +2360,7 @@ International Payments Summit [IPS](http://www.informaglobalevents.com/event/Int
 
 **27.4.12**
 
-“Innovationen und Neuentwicklungen im Zahlungsverkehr: Welche Innovationen bringen Mehrwerte ?” at Seminar Zahlungsverkehr Produkte – Infrastrukturen – Prozesse of IFF International Faculty of Finance, [IIR ZV Seminar](http://www.iir.de/produkt.aspx?pnr=P2500349), Frankfurt
+“Innovationen und Neuentwicklungen im Zahlungsverkehr: Welche Innovationen bringen Mehrwerte ?” at Seminar Zahlungsverkehr Produkte – Infrastrukturen – Prozesse of IFF International Faculty of Finance, IIR ZV Seminar, Frankfurt
 
 **8.5.12**
 
@@ -2367,7 +2384,7 @@ Vereinigung der Repräsentanten ausländischer Banken in Deutschland e.V. (VRAB,
 
 **5.9.12**
 
-“Innovationen und Neuentwicklungen im Zahlungsverkehr: Welche Innovationen bringen Mehrwerte ?” at Seminar Zahlungsverkehr Produkte – Infrastrukturen – Prozesse of IFF International Faculty of Finance, [IIR ZV Seminar](http://www.iir.de/produkt.aspx?pnr=P2500350), Frankfurt
+“Innovationen und Neuentwicklungen im Zahlungsverkehr: Welche Innovationen bringen Mehrwerte ?” at Seminar Zahlungsverkehr Produkte – Infrastrukturen – Prozesse of IFF International Faculty of Finance, IIR ZV Seminar, Frankfurt
 
 **6.9.12**
 
@@ -2426,7 +2443,7 @@ Panel at [Intra-day Liquidity Risk conference](http://www.infoline.org.uk/event/
 **4.12.12**
 
 “Die Zukunft des Zahlungsverkehrs”  
-Podium at [“The Future of Cash Management”](http://www.slg.co.at/FutureofCashManagement), Frankfurt
+Podium at [“The Future of Cash Management”](https://web.archive.org/web/20160427105115/http://www.slg.co.at/FutureofCashManagement), Frankfurt
 
 **x.x.12**
 
@@ -2440,11 +2457,11 @@ eSEPA Update to EACB PSWG, Brussels
 
 **2.3.11**
 
-“Is Asia the Future?” in “Leading Edge” at [Digital Money Forum](http://www.digitalmoneyforum.com/), London – [tweeted](https://twitter.com/tomiahonen/statuses/42949846436560896) and [blogged](http://digitaldebateblogs.typepad.com/digital_money/2011/03/not-as-big-in-japan.html) about
+“Is Asia the Future?” in “Leading Edge” at [Digital Money Forum](http://www.digitalmoneyforum.com/), London – [tweeted](https://twitter.com/tomiahonen/statuses/42949846436560896) and [blogged](https://web.archive.org/web/20110309084315/http://digitaldebateblogs.typepad.com/digital_money/2011/03/not-as-big-in-japan.html) about
 
 **21.3.11**
 
-Participant in Digital Money Debate “Is it now time to get rid of cash” at “Cash is Dead – Long Live Digital Money” summit within the International Payments Summit [IPS](http://www.icbi-events.com/ips/), London
+Participant in Digital Money Debate “Is it now time to get rid of cash” at “Cash is Dead – Long Live Digital Money” summit within the International Payments Summit [IPS](https://web.archive.org/web/20101228002555/http://www.icbi-events.com/ips/), London
 
 **14.-15.4.11**
 
@@ -2492,7 +2509,7 @@ Keynote, Moderation and Management Equens Innovations Sounding Board, Palazzo Al
 
 **8.11.11**
 
-“Innovationen und Neuentwicklungen im Zahlungsverkehr: Welche Innovationen bringen Mehrwerte ?” at Seminar Zahlungsverkehr Produkte – Infrastrukturen – Prozesse of IFF International Faculty of Finance, [IIR ZV Seminar](http://www.iir.de/produkt.aspx?pnr=P2500263&lang=DE&fid=2&tid=5), Frankfurt
+“Innovationen und Neuentwicklungen im Zahlungsverkehr: Welche Innovationen bringen Mehrwerte ?” at Seminar Zahlungsverkehr Produkte – Infrastrukturen – Prozesse of IFF International Faculty of Finance, IIR ZV Seminar, Frankfurt
 
 **11.11.11**
 
@@ -2522,11 +2539,11 @@ Keynote, Moderation and Management Equens Innovations Sounding Board, Palazzo Al
 
 **8.3.10**
 
-Innovations in Payment Services and Payment Delivery Channels Round Table at [IPS](http://www.icbi-events.com/ips/), the most significant payments conference in Europe, London
+Innovations in Payment Services and Payment Delivery Channels Round Table at [IPS](https://web.archive.org/web/20101228002555/http://www.icbi-events.com/ips/), the most significant payments conference in Europe, London
 
 **10.3.10**
 
-“You’re All Crazy, Cash is King” [Digital Money Forum](http://www.digitalmoneyforum.com/), with MIT, Google, The Bill & Melinda Gates Foundation, Citi, Barclaycard, the Future Foundation, American Express, SWIFT, the British Retail Consortium, Vodafone, Orange etc., London. Quoted in whittering American [blog](http://www.newswireless.net/index.cfm/article/8273)
+“You’re All Crazy, Cash is King” [Digital Money Forum](http://www.digitalmoneyforum.com/), with MIT, Google, The Bill & Melinda Gates Foundation, Citi, Barclaycard, the Future Foundation, American Express, SWIFT, the British Retail Consortium, Vodafone, Orange etc., London. Quoted in whittering American [blog](https://web.archive.org/web/20100711144345/http://www.newswireless.net/index.cfm/article/8273)
 
 **11.3.10**
 
@@ -2542,7 +2559,7 @@ Keynote+Panel: “The next wave of payment innovation” [MEFTEC](http://www.mef
 
 **22-24.9.10**
 
-“Parallels between Energy & Banking Industries” at [Metering, Billing/CRM Europe](http://www.metering-europe.com/) conference, Europe’s top event with 3000 professionals, Vienna
+“Parallels between Energy & Banking Industries” at [Metering, Billing/CRM Europe](https://web.archive.org/web/20100516235856/http://www.metering-europe.com/) conference, Europe’s top event with 3000 professionals, Vienna
 
 **13.10.10**
 
@@ -2550,7 +2567,7 @@ Keynote+Panel: “The next wave of payment innovation” [MEFTEC](http://www.mef
 
 **27.10.10**
 
-“Retaining Control while Outsourcing Corporate Payments” Open Theatre Presentation at the world’s premier financial services event [SIBOS](http://www.swift.com/sibos2010), Amsterdam
+“Retaining Control while Outsourcing Corporate Payments” Open Theatre Presentation at the world’s premier financial services event [SIBOS](https://web.archive.org/web/20100609031551/http://www.swift.com/sibos2010), Amsterdam
 
 **3.11.10**
 
@@ -2566,4 +2583,4 @@ Keynote+Panel: “The next wave of payment innovation” [MEFTEC](http://www.mef
 
 **23.3.10, 21.9.10 and 8.12.10**
 
-“Innovationen und Neuentwicklungen im Zahlungsverkehr” at Seminar Zahlungsverkehr A-Z und ZV update of IFF International Faculty of Finance, [IIR ZV Seminar](http://www.iir.de/produkt.aspx?pnr=P2500263&lang=DE&fid=2&tid=5) with Deutsche Bank and Commerzbank, Wiesbaden
+“Innovationen und Neuentwicklungen im Zahlungsverkehr” at Seminar Zahlungsverkehr A-Z und ZV update of IFF International Faculty of Finance, IIR ZV Seminar with Deutsche Bank and Commerzbank, Wiesbaden

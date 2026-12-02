@@ -461,7 +461,7 @@ Vortrag beim [Arbeitskreis ePayment](http://www.ak-epayment.de/), der Fachgrupp
 Opening speech at the international Conference “Online Banking as a European Internet Payment System” with ECB and OECD at Institute for Economic Policy, Chair for Money and Banking, University of Karlsruhe
 
 **5.4.06** “Payment-based Innovations in the SEPA context”  
-at 5th international EPCA conference [“Payment Innovation beyond SEPA”](http://www.epcaconference.com/), Amsterdam. Attendees from 25 countries. Further speakers include Mssrs. Godeffroy (ECB), Hartsink (EPC), Labak (Mastercard), van der Velde (VISA), Haasdijk (Interpay), Lamberti (Dt.Bk), Daberkow (Postbank). Sponsors: Microsoft, Interpay, Capgemini, SAP, Atos Origin. Media partners: Banking Review, European Card Review
+at 5th international EPCA conference [“Payment Innovation beyond SEPA”](https://web.archive.org/web/20080907110600/http://www.epcaconference.com/), Amsterdam. Attendees from 25 countries. Further speakers include Mssrs. Godeffroy (ECB), Hartsink (EPC), Labak (Mastercard), van der Velde (VISA), Haasdijk (Interpay), Lamberti (Dt.Bk), Daberkow (Postbank). Sponsors: Microsoft, Interpay, Capgemini, SAP, Atos Origin. Media partners: Banking Review, European Card Review
 
 **8.5.06** “Innovationen rund um SEPA”  
 Vortrag am Eröffnungstag des 6. Zahlungsverkehr-Forum 2006 von IIR, Frankfurt/Offenbach neben Sprechern von EZB, BdB, BMFin, Bundesbank usw.
@@ -503,7 +503,7 @@ Leitung und Moderation des Workshops “Neue Herausforderungen durch e-Commerce�
 
 **13.9.07** Moderation of the Equens Client-User Workshop on eInvoicing, Helsinki
 
-**6.11.07** [The Quest for Payment-based Innovations: E-Invoicing](http://digitaldebateblogs.typepad.com/digital_money/2007/08/international-e.html#more)[  
+**6.11.07** [The Quest for Payment-based Innovations: E-Invoicing](https://web.archive.org/web/20250910101422/http://digitaldebateblogs.typepad.com/digital_money/2007/08/international-e.html#more)[  
 with Lady Maitland at “International E-Finance Intensive” Payments Law and Policy Conference, London](https://web.archive.org/web/20101101112441/http://www.e-comlaw.com:80/iefi/index.asp?section=intro)
 
 **9.11.07** “European Economic Developments in Payment Systems”  
@@ -533,7 +533,7 @@ Vortrag bei der Sitzung der ZKA Spiegelarbeitsgruppe “e-/m-Payments” im Haus
 Strategy Panelist at Europe’s Largest Payment Event, the 16th Annual International Payments Summit “Time for Change” with over 600 senior executives from 40 countries and just \*everybody\*, London
 
 **9.7.08** Strategy Roundtable: E & M SEPA: What needs to happen now ?  
-participant as representative of the EPC at [ICBI/IPS](http://www.sepaeurope.com/)‘s Single Euro Payment Area Conference, Amsterdam
+participant as representative of the EPC at ICBI/IPS‘s Single Euro Payment Area Conference, Amsterdam
 
 **7.10.08** “Chance SEPA: Innovative Zahlungsmöglichkeiten”  
 als Vertreter des EPC beim Innovationstag / Innovationskongress der [CIBI](https://web.archive.org/web/20101102085137/http://www.cibi2008.de:80/) (Conference on Innovation in the Banking Industry).  
@@ -544,7 +544,7 @@ Equens’ International Client-Usergroup, Hamburg
 
 **27.10.08** “Why SEPA works and mobile payments don’t”  
 Keynote speaker at [Financial Services Club](http://www.fsclub.co.uk/) for Senior Executives and Decision Makers from banks, insurance companies, technology firms, consultancies in a series of keynote speakers and luminaries from the industry airing their views on the future of financial services. After EU Commissioner Charles McCreevy etc., Old Library, Lloyds Building, London  
-+[ iTunes Podcast](http://www.chyp.com/podcasts/DMF_069_Michael_Salmony.mp3) Interview with Dave Birch, Hyperion Consulting
++[ iTunes Podcast](https://web.archive.org/web/20090620100216/http://www.chyp.com/podcasts/DMF_069_Michael_Salmony.mp3) Interview with Dave Birch, Hyperion Consulting
 
 **11.11.08** “Mehrwertdienste auf Basis der SEPA-Verfahren”  
 Vortrag auf VÖB Fachtagung Zahlungsverkehr & Kartensysteme “Zahlungsverkehr im Umbruch”, Berlin
@@ -570,7 +570,7 @@ Fraunhofer Innovation Forum “Banks & Future” – Inauguration meeting of Eur
 at Rabobank, to strategists, product developers, business managers,Utrecht
 
 **7.10.09** “SEPA – was kommt als Nächstes”  
-[CIBI Innovationstag](http://www.cibi2009.de/), Wege aus der Bankenkrise, Session “Erträge generieren – Innovative Lösungen für Firmenkunden”, mit Director General EZB, Coo Allianz usw., München
+[CIBI Innovationstag](https://web.archive.org/web/20090620054604/http://www.cibi2009.de/), Wege aus der Bankenkrise, Session “Erträge generieren – Innovative Lösungen für Firmenkunden”, mit Director General EZB, Coo Allianz usw., München
 
 **8.-9.10.09** “How (not) to get rid of Paper”  
 Equens Client User Group meeting, Frankfurt
