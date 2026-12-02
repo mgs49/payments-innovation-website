@@ -243,11 +243,6 @@ Speaker at [Cyprus Fintech Summit](https://cyprusfintechsummit.com/), Grand Reso
 
 ## 2024
 
-**2024**
-
-**?.?.24**  
-Panel or Keynote at Trust Live conference focused on financial services industry aspects of identity authentication and trust with SME speakers
-
 **14-15.2.24**
 
 Conference chair/moderator at [“Open Banking & CX Transformation Forum”](https://web.archive.org/web/20231201222600/https://www.kinfos.events/obcx/), Berlin
@@ -402,8 +397,6 @@ Keynote “Implications to Banks through CBDC/D€” at the Euro Banking Associ
 **16.1.23**
 
 Presentation of Open Finance Manifesto to Swedish Finance Ministry
-
-Trust Live conference in 2024 ?   We’re still in planning phase at the moment but are putting together a provisional list of SME speakers for the event, which is very much focused on financial services industry aspects of identity authentication and trust.  I don’t have any dates right now but would a panel slot or a keynote speaking
 
 **10.2.23**
 
@@ -876,7 +869,7 @@ live [recordings](https://www.youtube.com/embed/1-zU_qCTQSE?rel=0&autoplay=1&&ut
 >
 > — Worldline Global (@WorldlineGlobal) [January 20, 2021](https://twitter.com/WorldlineGlobal/status/1351805423918133248?ref_src=twsrc%5Etfw)
 
-23.2.21 – [The Rise and Role of Crytography & Digital Currency in European Banking’s Future](https://www.brighttalk.com/webcast/18085/459674?utm_source=Worldline&utm_medium=brighttalk&utm_campaign=459674) – with over 1150 views and 5 star rating – see [recording](https://www.youtube.com/watch?v=idzJccItwwc&feature=youtu.be&ab_channel=equensWorldline)  
+23.2.21 – [The Rise and Role of Cryptography & Digital Currency in European Banking’s Future](https://www.brighttalk.com/webcast/18085/459674?utm_source=Worldline&utm_medium=brighttalk&utm_campaign=459674) – with over 1150 views and 5 star rating – see [recording](https://www.youtube.com/watch?v=idzJccItwwc&feature=youtu.be&ab_channel=equensWorldline)  
 23.3.21 – [How A Digital Customer Experience Can Help Banks Thrive in Today’s Digital World](https://www.brighttalk.com/webcast/18085/459675) – see recording  
 
 [See the post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:6787645652303257600/)
@@ -1260,7 +1253,7 @@ NACHA Payments Innovation Alliance with senior executives from US and internatio
 **28.6.19**
 
 The Potential of Open Banking  
-as keynote speaker by invitation of board of Banco de Portugal for strategic debate at Portuguese Interbank Payment Commission (CISP) chaired by Banco de Portugal with with high-level representatives of key banks, the Portuguese State Treasury, SIBS Forward Payments solution (ACH) at Executive Board level, Portugese Central Bank, Lisbon
+as keynote speaker by invitation of board of Banco de Portugal for strategic debate at Portuguese Interbank Payment Commission (CISP) chaired by Banco de Portugal with with high-level representatives of key banks, the Portuguese State Treasury, SIBS Forward Payments solution (ACH) at Executive Board level, Portuguese Central Bank, Lisbon
 
 **3.7.19**
 
@@ -1337,7 +1330,7 @@ at [PSE Merchant Acquiring](https://web.archive.org/web/20190922033144/https://p
 
 **26-27.11.19**
 
-“Identity is bigger than Payments” on innovation stage at [TrusTech](https://www.trustech-event.com/), The Leading Event  for Digital Trust Technologies, with 8.000 participants fro 143 countries, Cannes
+“Identity is bigger than Payments” on innovation stage at [TrusTech](https://www.trustech-event.com/), The Leading Event  for Digital Trust Technologies, with 8.000 participants from 143 countries, Cannes
 
 **27-28.11.19**
 
@@ -1380,8 +1373,8 @@ and Panelist at House of Finance discussion on “Chinese banking/payments” wi
 
 **8.2.18**
 
-Fintech Dialog rund um ZV und Blockhain hype  
-at [TechQuartier](https://www.techquartier.com/), a focal access point to the startup and FinTech community in the largest financial center in continental Europe, Frankfurt
+Fintech Dialog rund um ZV und Blockchain hype  
+at [TechQuartier](https://www.techquartier.com/), a focal access point to the startup and FinTech community in the largest financial centre in continental Europe, Frankfurt
 
 **21.2.18**
 

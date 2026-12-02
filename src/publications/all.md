@@ -252,7 +252,7 @@ published by [PPI Consultancy](/assets/uploads/2019/01/PPISalmonyeID2018.pdf) 
 
 **Beheer van digitale identiteit kan veiliger en handiger (Digital identity management can be more secure  
 and more convenient – Public vs Private Identity Provision)**  
-in [Atos’ GOV Magazine](/assets/uploads/2019/01/GOVAtoseID.pdf), with 7.300 printed copies and digital targeted towards Dutch public care/wellfare market
+in [Atos’ GOV Magazine](/assets/uploads/2019/01/GOVAtoseID.pdf), with 7.300 printed copies and digital targeted towards Dutch public care/welfare market
 
 Interview in **[FinTech Times](https://thefintechtimes.com/)** on future of Fintech, financial inclusion etc
 

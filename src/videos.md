@@ -153,7 +153,7 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **20.02.95** “Interaktives Fernsehen” Intendanz Südwestfunk, Baden-Baden
 
-**08.03.00** “Green Card – The IT Personell Market in Germany” Interview with BBC World Service
+**08.03.00** “Green Card – The IT Personnel Market in Germany” Interview with BBC World Service
 
 **10.07.00** Strategische Allianz DG BANK/Siemens zu E-Commerce Presseerklärung, Vortrag zum strategischen Hintergrund
 
@@ -167,7 +167,7 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 
 **24.01.03** Interview zu Strukturreformen in der Finanzdienstleistungsindustrie in “Who-is-Who in eFinance” durch whois Verlag
 
-**23.10.03** Podiumsdiskussion der Systems zu Industrialisierung des Bankgeschäfts – Sourcing und Technologiestrategien als Erfolgsfaktoren. Mit Vorständen (HP, Siemens, Mircosoft, Accenture, Audi, Springer, Premiere), MdBs, Tom Groth, Thomas Middelhoff. Übertragen in n-tv und live im Internet.
+**23.10.03** Podiumsdiskussion der Systems zu Industrialisierung des Bankgeschäfts – Sourcing und Technologiestrategien als Erfolgsfaktoren. Mit Vorständen (HP, Siemens, Microsoft, Accenture, Audi, Springer, Premiere), MdBs, Tom Groth, Thomas Middelhoff. Übertragen in n-tv und live im Internet.
 
 **4.02.04** TV-Interview durch T-mobile zu Business und Privatanwendung von Konvergenten Endgeräten (Smart-Phone, PDA, Laptop, Konsolen) über Mobile Hochgeschwindigkeitsnetze (W-LAN, GPRS, UMTS)
 

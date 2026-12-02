@@ -257,7 +257,7 @@ IBM Seminar für Vorstände von Kreditinstituten aus Deutschland, Österreich un
 
 **05.06.96** “Die Datenautobahn durch Büro und Wohnzimmer”  
 Jahreshauptversammlung der Volksbank, Elmshorn  
-(Nach Lew Kopelew, Valetin Falin, Ulrich Wickert, Fr. Höhler)
+(Nach Lew Kopelew, Valentin Falin, Ulrich Wickert, Fr. Höhler)
 
 **18.06.96** “Multimedia in der Wirtschaft – Traum oder Wirklichkeit ?”  
 Festvortrag der Abschlußfeier der Akademie Bayerischer Genossenschaften  
@@ -422,7 +422,7 @@ Vortrag auf Management Circle Konferenz zu Zahlungsverkehr im Euroland
 **15.5.03** “Welche E-Governmentdienste braucht der Nutzer ?”  
 Podiumsdiskussion mit Bundesinnenministerium, Institut für Europäisches Medienrecht und Professoren der Tagung “Technik für Nutzer – Rechtliche Regelung für eine Nutzergerechte Technik”, Landesanstalt für Kommunikation und der Landeszentrale für politische Bildung, Veranstaltungsreihe “Allianz von Medienrecht und Informationsrecht”, Stuttgart
 
-**23.10.03** Podiumsdiskussion der Systems zu Industrialisierung des Bankgeschäfts – Sourcing und Technologiestrategien als Erfolgsfaktoren. Mit Vorständen (HP, Siemens, Mircosoft, Accenture, Audi, Springer, Premiere), MdBs, Tom Groth, Thomas Middelhoff. Übertragen in n-tv und live im Internet.
+**23.10.03** Podiumsdiskussion der Systems zu Industrialisierung des Bankgeschäfts – Sourcing und Technologiestrategien als Erfolgsfaktoren. Mit Vorständen (HP, Siemens, Microsoft, Accenture, Audi, Springer, Premiere), MdBs, Tom Groth, Thomas Middelhoff. Übertragen in n-tv und live im Internet.
 
 **28.10.03** “Neue Finanzdienstleistungen – Neue Arbeitsbedingungen in der Bank der Zukunft”  
 Eröffnungsredner im Plenumsreferat auf „Anwendertag Arbeiten mit dem Netz“, Haus der Wirtschaft, Stuttgart neben Präsident des Landesgewerbeamtes, Staatssekretär WiMin BaWue, Vorsitzender IG BCE
@@ -466,7 +466,7 @@ at 5th international EPCA conference [“Payment Innovation beyond SEPA”](htt
 **8.5.06** “Innovationen rund um SEPA”  
 Vortrag am Eröffnungstag des 6. Zahlungsverkehr-Forum 2006 von IIR, Frankfurt/Offenbach neben Sprechern von EZB, BdB, BMFin, Bundesbank usw.
 
-**12.5.06** “Innovation Managment – what can you expect from it ?”  
+**12.5.06** “Innovation Management – what can you expect from it ?”  
 closing speech at 1st TAI Client Usergroup meeting, Grand Hotel Esplanade, Berlin
 
 **15./16.5.06** “Payment-basierte Innovationen zur Optimierung der Financial Supply Chain”  

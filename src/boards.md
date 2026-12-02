@@ -44,7 +44,7 @@ Board positions, advisory boards, non-exec roles, committees etc.
 ### Publishing/Media
 
 - Co-creator and director of Transaction Innovation Forum, Japan
-- Program Committee of the International Conference on Financial Technology (ICFT), Singapore
+- Programme Committee of the International Conference on Financial Technology (ICFT), Singapore
 - Advisory Board to International Payments Summit/Payment International IPS/IP (“Europe’s Most Prestigious Payments Forum”), Leadership board to Kinfos’ Instant Payments Summit and their Open Banking Forum and more, such as the international CBDC Conference
 - Advisory Board to Currency Research (“The World’s Resource for Currency Knowledge”), the leading global resource for central banks, their suppliers, and the related supply chain for currency and payment systems
 - Editorial board of Henry Stewart Publications (Journal of Payments Strategy & Systems JPSS – the internationally leading peer-reviewed journal for international advances in payments, also Applied Marketing Analytics, Journal of Risk Management in Financial Institutions, Journal of Urban Regeneration & Renewal), London
@@ -136,16 +136,16 @@ In the above Gremia Michael is representing/nominated by
 - Instigated and manages the **Equens Innovation Sounding Board (EISB)** to innovate in processes, products, services, technologies and strategies together with academics, consultants, new entrants into the payment space and major international banks
 - Advisor to **SWIFT Innotribe**, the Innovation initiative of SWIFT, the Society for Worldwide Interbank Financial Telecommunication, through which the financial world (9,000 banking organisations, securities institutions and corporate customers in 209 countries) conducts its business operations
 - Representative within **Mobey Forum**, the leading forum between international banks and telecommunications operators, representing more than 25% of the world’s banking customers (450 million people)
-- Liason to EACB (European Association of Cooperative Banks),**Confédération Internationale des Banques Populaires (CIBP)** and UNICO Banking Group on payment-based innovations (e- Payment, m-Payment, e-ID/DigSig, e-Invoicing etc.)
+- Liaison to EACB (European Association of Cooperative Banks),**Confédération Internationale des Banques Populaires (CIBP)** and UNICO Banking Group on payment-based innovations (e- Payment, m-Payment, e-ID/DigSig, e-Invoicing etc.)
 - Member of the **Innovationcircle of the Supervisory and Advisory Board of IDS Scheer**, with Board Members from KarstadtQuelle and Deutsche Bank
 - Member of **Executive round table on m-Payments** with industry leaders from financial, retail, content providing sectors and regulators, with EC, ECB by invitation of EPC chairman
 - Invited as expert to **European Commission PARSIVAL** (Protection and Trust in Financial Infrastructures) Project with European Commission, German Economics Ministry, European Central Bank on critical financial infrastructures
 - Member of **Multimedia Futurecommission** of Booz Allen & Hamilton
-- Member of the program committee and advisory council on the Networked Economy of the international conferences on **Economics of Computer Sciences** and the conference on **Information Systems in the Financial Services Industry** on the “Information Age Economy”
+- Member of the programme committee and advisory council on the Networked Economy of the international conferences on **Economics of Computer Sciences** and the conference on **Information Systems in the Financial Services Industry** on the “Information Age Economy”
 - Member of **Multimedia Enquete commission** of the parliament of the German county of Baden- Württemberg. Then Member of the Multimedia Enquete commission of the national German government
 - Member of the expert council of the **German national Ministry of Education, Science, Research and Technology** on the subject of “Services of the Future“ on the Transformation of Services through new Technologies
 - Member of the jury and supervisory board of Media@Komm – a multi-million initiative of the  
   **German national Ministry of Science and Technology on eGovernment**
-- Member of program committee on Trends and State-of-the-art in Banking Business on “**International Innovation in the Banking Industry**” of the Institute of Banking Computer Science and Bank Strategy at the University of Regensburg in cooperation with the national Ministry for Education and Research, the ERF European Association of Research Institutes on Finance and IT/German national association for computer science, special group “Informationssystems in the Financial Economy”
+- Member of programme committee on Trends and State-of-the-art in Banking Business on “**International Innovation in the Banking Industry**” of the Institute of Banking Computer Science and Bank Strategy at the University of Regensburg in cooperation with the national Ministry for Education and Research, the ERF European Association of Research Institutes on Finance and IT/German national association for computer science, special group “Informationssystems in the Financial Economy”
 - Member, together with other “personalities of economics, science and society” of the **“Futur” committee** of the BMBF (Ministry for Research and Education) for the interdisciplinary dialogue, also internationally(**EU, OECD, UN**), for the identification of future research focus
 - Member of **Advisory board of CMG plc** (now Logica)
