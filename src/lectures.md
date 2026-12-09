@@ -20,6 +20,9 @@ What I generally talked about over the last 15 years:
 
 ## 2027
 
+**11.1.27**  
+Invited to the [Bank of Israel Payments Conference 2027 “Connected”](https://bankpayments27.forms-wizard.online/website/index), Expo Tel Aviv
+
 **15-16.6.27**  
 Moderate panel discussion on tokenised money and promote the EBA Academy with 1400 senior professionals from 40 countries, [EBAday](https://www.ebaday.com/), Roma Convention Center La Nuvola, Rome
 
