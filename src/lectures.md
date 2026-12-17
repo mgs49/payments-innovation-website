@@ -23,6 +23,9 @@ What I generally talked about over the last 15 years:
 **11.1.27**  
 Invited to the [Bank of Israel Payments Conference 2027 “Connected”](https://bankpayments27.forms-wizard.online/website/index), Expo Tel Aviv
 
+**16.3.27**  
+Invited as speaker in the session “Redefining Money and Payments: The Rise of Digital Money Instruments” at the SEACEN-KIF-BOK Payment Systems Seminar “The Future of Payments: Navigating the Next Wave of Innovation and Transformation”, Seoul
+
 **15-16.6.27**  
 Moderate panel discussion on tokenised money and promote the EBA Academy with 1400 senior professionals from 40 countries, [EBAday](https://www.ebaday.com/), Roma Convention Center La Nuvola, Rome
 
