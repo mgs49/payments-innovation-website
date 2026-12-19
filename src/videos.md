@@ -199,13 +199,13 @@ All episodes of [The Payments Trilogue](https://thepaymentstrilogue.com/) are av
 **September 2018** Invited by The Telegraph’s Director of Programming for a filmed thought leadership interview on “The Digital Transformation” on Blockchain not for Payments
 
 **August 2019** Podcast with figo in [PaymentAndBanking](https://paymentandbanking.com/psd2-open-banking-und-was-kommt-danach-fintech-podcast-221/) on „Open Banking – looking beyond PSD2″  
-announced in tweet and Michael called [“personifizierte Cool Brittania”](https://twitter.com/joergjessen/status/1164894565767290881)
+announced in tweet and Michael called [“personifizierte Cool Britannia”](https://twitter.com/joergjessen/status/1164894565767290881)
 
 **2019** Massive social media promotions for New Scientist Live (see the short clips above)
 
 **2019** Interviewed by bull.io Blockchain Media at New Scientist Live on Technology and Society
 
-**October 2019** equensWorldine CMO Alessandro Baroni Finextra SIBOS interview [“Identity is bigger than payments”](https://www.finextra.com/videoarticle/2209/identity-is-bigger-than-payments?utm_medium=videoflash&utm_source=2019-10-8&member=98091)
+**October 2019** equensWorldline CMO Alessandro Baroni Finextra SIBOS interview [“Identity is bigger than payments”](https://www.finextra.com/videoarticle/2209/identity-is-bigger-than-payments?utm_medium=videoflash&utm_source=2019-10-8&member=98091)
 
 **April 2020** Cited by EPA Emerging Payments Association whitepaper ‘unleashing the potential of open banking’
 

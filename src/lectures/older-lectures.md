@@ -120,7 +120,7 @@ at IBM Informatiktage, Würzburg
 **25.09.91** “Perspectives of Open Telecommunications in Europe”  
 at 3rd COMPIA Conference, Martin-Luther-University, Halle-Wittenberg
 
-**26.09.91** “High-speed Computernets – Prespectives for Open Communication”  
+**26.09.91** “High-speed Computernets – Perspectives for Open Communication”  
 at CIP (Computer Investment Programme) Congress, Berlin
 
 **27.09.91** “Perspectives of Open Telecommunication in W.-Europe in the 90s”  
@@ -200,7 +200,7 @@ Arbeitgeberempfang des Oberbürgermeisters, Leonberg
 der Baden-Württembergischen Landesregierung
 
 **28.04.95** [“Multimedia – aus Sicht der IT-Industrie”](/assets/uploads/2019/01/telekom.pdf)  
-Telekom München, neben Hultsch (DT), Middelhoff (BAG)  
+Telekom München, neben Hultzsch (DT), Middelhoff (BAG)  
 Reported in the Süddeutsche Zeitung, 2nd May 1995, p. 22: [“Interaktives TV kommt nur langsam voran”](/assets/uploads/2019/01/szitv.jpg)  
 [<img src="/assets/uploads/2019/01/szitv.jpg" alt="Süddeutsche Zeitung, 2nd May 1995" class="press-page" loading="lazy" width="436" height="414">](/assets/uploads/2019/01/szitv.jpg)
 
@@ -445,7 +445,7 @@ Gastvortrag am Institut für Wirtschaftswissenschaft der Johann Wolfgang Goethe-
 Vorlesung “Informationsmanagement” am Institut für Wirtschaftsinformatik, Fachbereich Wirtschaftswissenschaft der Philipps-Universität Marburg, Marburg
 
 **12.7.04** “Die Strukturellen Auswirkungen des Technologie-Einsatzes auf Finanzdienstleister”  
-Abschlußvortrag der Ringvorlesung “Standort Internet” in einer Sonder-/Gemeinschaftveranstaltung des IHK und des Instituts für Informatik und Gesellschaft, Freiburg
+Abschlußvortrag der Ringvorlesung “Standort Internet” in einer Sonder-/Gemeinschaftsveranstaltung des IHK und des Instituts für Informatik und Gesellschaft, Freiburg
 
 **23.9.04** “Innovationsmanagement: Hard Facts und Weiche Werte”  
 Abendvortrag der Kick-Off Veranstaltung der Konzern-IT-Leiter und Vorständen der DZ BANK, Bausparkasse Schwäbisch Hall, R+V Versicherung, UNION Investment, Frankfurt
@@ -461,7 +461,7 @@ Vortrag beim [Arbeitskreis ePayment](http://www.ak-epayment.de/), der Fachgrupp
 Opening speech at the international Conference “Online Banking as a European Internet Payment System” with ECB and OECD at Institute for Economic Policy, Chair for Money and Banking, University of Karlsruhe
 
 **5.4.06** “Payment-based Innovations in the SEPA context”  
-at 5th international EPCA conference [“Payment Innovation beyond SEPA”](https://web.archive.org/web/20080907110600/http://www.epcaconference.com/), Amsterdam. Attendees from 25 countries. Further speakers include Mssrs. Godeffroy (ECB), Hartsink (EPC), Labak (Mastercard), van der Velde (VISA), Haasdijk (Interpay), Lamberti (Dt.Bk), Daberkow (Postbank). Sponsors: Microsoft, Interpay, Capgemini, SAP, Atos Origin. Media partners: Banking Review, European Card Review
+at 5th international EPCA conference [“Payment Innovation beyond SEPA”](https://web.archive.org/web/20080907110600/http://www.epcaconference.com/), Amsterdam. Attendees from 25 countries. Further speakers include Messrs Godeffroy (ECB), Hartsink (EPC), Labak (Mastercard), van der Velde (VISA), Haasdijk (Interpay), Lamberti (Dt.Bk), Daberkow (Postbank). Sponsors: Microsoft, Interpay, Capgemini, SAP, Atos Origin. Media partners: Banking Review, European Card Review
 
 **8.5.06** “Innovationen rund um SEPA”  
 Vortrag am Eröffnungstag des 6. Zahlungsverkehr-Forum 2006 von IIR, Frankfurt/Offenbach neben Sprechern von EZB, BdB, BMFin, Bundesbank usw.
@@ -530,7 +530,7 @@ Moderation of Keynote, Presentation and Round Table at Equens’ 1st Open Paymen
 Vortrag bei der Sitzung der ZKA Spiegelarbeitsgruppe “e-/m-Payments” im Haus des BVR, Berlin
 
 **24.4.08** [“What will the latest E & M Payment Innovations mean for Payments Providers in Competitive and Operational Terms”](http://www.icbi-uk.com/ips/)  
-Strategy Panelist at Europe’s Largest Payment Event, the 16th Annual International Payments Summit “Time for Change” with over 600 senior executives from 40 countries and just \*everybody\*, London
+Strategy Panellist at Europe’s Largest Payment Event, the 16th Annual International Payments Summit “Time for Change” with over 600 senior executives from 40 countries and just \*everybody\*, London
 
 **9.7.08** Strategy Roundtable: E & M SEPA: What needs to happen now ?  
 participant as representative of the EPC at ICBI/IPS‘s Single Euro Payment Area Conference, Amsterdam
@@ -576,7 +576,7 @@ at Rabobank, to strategists, product developers, business managers,Utrecht
 Equens Client User Group meeting, Frankfurt
 
 **3.11.09** “Innovations in Payments”  
-“Effizenz durch Synergie, Innovation durch Zusammenarbeit”
+“Effizienz durch Synergie, Innovation durch Zusammenarbeit”
 
 [<img src="/assets/uploads/2019/01/petersberg-300x171.jpg" class="centre" loading="lazy" width="300" height="171">](/assets/uploads/2019/01/petersberg.jpg)  
 Petersberger Electronic Banking Forum, neben WestLB, Deutsche Bank usw., Bundesgästehaus, Petersberg bei Bonn

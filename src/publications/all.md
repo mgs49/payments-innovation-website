@@ -78,7 +78,7 @@ Promoted by [Fintech Istanbul](https://www.linkedin.com/posts/fintechistanbul_a%
 
 Nov 23 The Payers: “Where money comes from and where it is going – From printed banknotes to digital CBDC”  
 [Fulltext](https://thepaypers.com/expert-opinion/where-money-comes-from-and-where-it-is-going--1265503)  
-[Linkedin](https://www.linkedin.com/posts/mirela-c-33781741_the-paypers-cbdc-series-by-mirela-ciobanu-activity-7135273945250902016-aqsw/?utm_source=share&utm_medium=member_ios) promotion, [long read](https://www.linkedin.com/posts/m%C3%A9lisande-mual-29a548_where-money-comes-from-and-where-it-is-going-activity-7136372548706975744-3StI/?utm_source=share&utm_medium=member_ios) LinkedIn  
+[LinkedIn](https://www.linkedin.com/posts/mirela-c-33781741_the-paypers-cbdc-series-by-mirela-ciobanu-activity-7135273945250902016-aqsw/?utm_source=share&utm_medium=member_ios) promotion, [long read](https://www.linkedin.com/posts/m%C3%A9lisande-mual-29a548_where-money-comes-from-and-where-it-is-going-activity-7136372548706975744-3StI/?utm_source=share&utm_medium=member_ios) LinkedIn  
 Republished in [Northeypoint](https://northeypoint.substack.com/p/where-money-comes-from-and-where) by [Mike Chambers](https://www.linkedin.com/posts/-mike-chambers-_where-money-comes-from-and-where-it-is-going-activity-7153376173148819457-ui8n?utm_source=share&utm_medium=member_ios)
 
 [“Can Central Bank Digital Currencies (CBDCs) truly transform the realm of cross-border payments ?”](https://www.tradefinanceglobal.com/posts/cbdc-the-silver-bullet-for-cross-border-payments/), TMI Treasury Management International  
@@ -86,7 +86,7 @@ Republished in [Northeypoint](https://northeypoint.substack.com/p/where-money-co
 
 [LinkedIn](https://www.linkedin.com/posts/trade-finance-global_crossborderpayment-cbdc-globaltrade-activity-7122915682471591936-kfjZ/?utm_source=share&utm_medium=member_ios)
 
-Comment on [Bundesbank Discussion Paper on CBDC](https://www.linkedin.com/posts/activity-7200431881534812160-R8EU?utm_source=share&utm_medium=member_desktop) – Disintermdiating Banks, fast and slow
+Comment on [Bundesbank Discussion Paper on CBDC](https://www.linkedin.com/posts/activity-7200431881534812160-R8EU?utm_source=share&utm_medium=member_desktop) – Disintermediating Banks, fast and slow
 
 ## 2022
 
@@ -138,7 +138,7 @@ also in [Turkish](https://fintechistanbul.org/2021/10/03/ilerlemenin-yegane-yolu
 [tweeted](https://twitter.com/HSP_Journals/status/1225074321762201602),  promoted on [LinkedIn](https://www.linkedin.com/posts/henry-stewart-publications_fomo-blockchain-cryptocurrency-activity-6630837845181382656-gdDV), also by publisher and cited by several as [great analysis](https://twitter.com/dgwbirch/status/1239655016690061312)  
 [Full text](/assets/uploads/2021/01/How-Europe-can-stay-sane-in-a-world-shaken-by-Libra-Salmony.pdf) on “How Europe can stay sane in a world shaken by Libra”
 
-Building cyber resilience through openness, equensWordline Blog
+Building cyber resilience through openness, equensWorldline Blog
 
 “The digital identity assets that banks have are ripe for the picking” Worldline [blog](https://web.archive.org/web/20210621014452/https://equensworldline.com/en/home/blog/2020/january-20/20200106-the-digital-identity-assets-that-banks-have-are-ripe-for-the-picking.html), Jan 2020  
 Re-published in Dutch by [Banken.nl](https://www.banken.nl/nieuws/22361/tijd-rijp-voor-brede-inzet-digitale-identiteitsoplossingen-van-banken), the well-know national finance publication
@@ -152,7 +152,7 @@ EPI: The European Payments Initiative, equensWorldline Blog
 FPN Jahrbuch Beitrag
 
 [New Money Review](https://newmoneyreview.com/index.php/2020/07/07/breaking-the-grip-of-the-platforms/) on “[Breaking the grip of the platforms](https://web.archive.org/web/20200924155643/https://blubrry.com/newmoneyreview/63983018/breaking-the-grip-of-the-platforms/)” (see also podcast/media)  
-promoted on Linkedin and [tweeted](https://twitter.com/newmoneyreview/status/1281889764019335168) about under “want to understand in 30 minutes what’s going on in the internet” and [tweet](https://twitter.com/newmoneyreview/status/1280907318390120449) “What Libra has done” and [tweet](https://twitter.com/newmoneyreview/status/1280781591229476864) “We’re still using passwords – a 1970s technology” and [tweet](https://twitter.com/newmoneyreview/status/1280778066386657280) “Cybercrime is now run by companies with a CEO” and [tweet](https://twitter.com/newmoneyreview/status/1280544074345385984) “Opening up the world of data” and [tweet](https://twitter.com/newmoneyreview/status/1280526065627213825) “Germany alone has 58 different identity schemes” and [twee](https://twitter.com/newmoneyreview/status/1280501720607600640)t “Google can rummage around in all your bank data” and [tweet](https://twitter.com/newmoneyreview/status/1280483292274397184) “A new European data market”
+promoted on LinkedIn and [tweeted](https://twitter.com/newmoneyreview/status/1281889764019335168) about under “want to understand in 30 minutes what’s going on in the internet” and [tweet](https://twitter.com/newmoneyreview/status/1280907318390120449) “What Libra has done” and [tweet](https://twitter.com/newmoneyreview/status/1280781591229476864) “We’re still using passwords – a 1970s technology” and [tweet](https://twitter.com/newmoneyreview/status/1280778066386657280) “Cybercrime is now run by companies with a CEO” and [tweet](https://twitter.com/newmoneyreview/status/1280544074345385984) “Opening up the world of data” and [tweet](https://twitter.com/newmoneyreview/status/1280526065627213825) “Germany alone has 58 different identity schemes” and [twee](https://twitter.com/newmoneyreview/status/1280501720607600640)t “Google can rummage around in all your bank data” and [tweet](https://twitter.com/newmoneyreview/status/1280483292274397184) “A new European data market”
 
 “A single European Data Market is clearly the way forward” [Worldline newsletter for Sibos](https://web.archive.org/web/20201031110306/https://equensworldline.com/content/new-equensworldline/en/home/blog/2020/october-20/20201001-a-single-european-data-market-is-clearly-the-way-forward.html) on The European Strategy for Data, the Open Data Economy, importance of Digital Identity, Cybercrime. This will be read by thousands of interested people and is the highlight of the campaign, 1 Oct 2020
 
@@ -274,7 +274,7 @@ PPI Consultancy [forum](https://www.paytoday.de/klassischer-zahlungsverkehr/ins
 [Open Banking and API Report ](https://www.thepaypers.com/reports/open-banking-and-apis-a-new-era-of-innovation-in-banking/r769400)2017 – Innovation and Best Practices, The Payers
 
 **“Embrace the Changes”**  
-joint interview with Wordline CEO and “Worldline’s internationally renowned PSD2 Programme Director, Michael Salmony” with the European Commissioner for Competition, Margrethe Vestager, on PSD2 and the EU Commission’s vision for the European financial market and the FinTech industry, [Money 20/20](/assets/uploads/2019/01/MoneyMagEU2017.pdf) magazine, pp44-47, June 2017  
+joint interview with Worldline CEO and “Worldline’s internationally renowned PSD2 Programme Director, Michael Salmony” with the European Commissioner for Competition, Margrethe Vestager, on PSD2 and the EU Commission’s vision for the European financial market and the FinTech industry, [Money 20/20](/assets/uploads/2019/01/MoneyMagEU2017.pdf) magazine, pp44-47, June 2017  
 published and [tweeted](https://twitter.com/WorldlineGlobal/status/914777142361194501) about
 
 **“Blockchain – not for Payments?”**  
@@ -289,7 +289,7 @@ article written including Salmony contributions pre and [post](http://payment
 ## 2016
 
 **“Pan-European Mobile Peer-to-Peer Payment – and beyond”**  
-closing [paper](/assets/uploads/2019/01/European-mP2P-salmony-JDB.pdf) in inaungural edition of [Journal of Digital Banking](http://www.henrystewartpublications.com/jdb), Volume One, Number One, Summer 2016, ISSN 2397-060X, pp85-93, Henry Stewart publications  
+closing [paper](/assets/uploads/2019/01/European-mP2P-salmony-JDB.pdf) in inaugural edition of [Journal of Digital Banking](http://www.henrystewartpublications.com/jdb), Volume One, Number One, Summer 2016, ISSN 2397-060X, pp85-93, Henry Stewart publications  
 [cited](http://scholar.google.de/scholar_url?url=https://www.igi-global.com/chapter/mobile-payment-and-its-social-impact/204714&hl=en&sa=X&scisig=AAGBfm3zA58newZDK0gRuFhkoxKcENL4ZA&nossl=1&oi=scholaralrt) in “Mobile Payment and Its Social Impact” by Liguo Yu (Indiana University South Bend, USA) and Liping Sun (Harbin University of Science and Technology, China) – Mobile Applications and Solutions for Social Inclusion, 2018
 
 **[“The Future Use of Instant Payments – from Infrastructure to Novel Applications“](/assets/uploads/2019/01/use-of-instant-payments-salmony.pdf)** in [“Digital Payments – Revolution im Zahlungsverkehr – Geschäftsmodelle, Prozesse und Daten”](https://web.archive.org/web/20241012043043/http://www.frankfurt-school-verlag.de/programm/digital_payments.html#stop) (the first professional book on Digital Payments) with ECB etc, ISBN 978-3-95647-073-8, Sept 2016, pp57-82  
@@ -367,7 +367,7 @@ M. Salmony **[“Access to accounts: Why banks should embrace an open future”
 [Cited](https://opus.hs-furtwangen.de/frontdoor/index/index/docId/5499) in “Situation and Trends in Fintech Industry with a Special Focus on Mobile Payments” by Christal Yap, Hochschule Furtwangen, International Business Management, 2019  
 [Cited](https://web.archive.org/web/20210421055823/http://journal2.uad.ac.id/index.php/ijiefb/article/view/2703) in Journal of Islamic Economics, Finance and Banking under “Financial Technology Regulation in Malaysia and Indonesia: A Comparative Study” by Aulia Arifatu Diniyya, Mahdiah Aulia, Rofiul Wahyudi, 2020  
 [Cited](https://web.archive.org/web/20220704063605/http://proceeding.rsfpress.com/index.php/ic-smart/index) in Proceeding on International Conference of Science Management Art Research Technology (IC-SMART), Volume 1 Number 1 (2020): 101-116, “Constituents Driving Interest in Using E-Wallets in Generation Z” by Sekolah Tinggi Ilmu Ekomomi Sultan Agung, Indonesia  
-[Cited](https://scholar.google.de/scholar_url?url=https://www.researchgate.net/profile/Neeta-Jayabalan/publication/355214194_FINTECH_ADOPTION_AMONG_MILLENNIALS_IN_SELANGOR/links/6168eace66e6b95f07cb6ff3/FINTECH-ADOPTION-AMONG-MILLENNIALS-IN-SELANGOR.pdf&hl=en&sa=X&d=4213793895967753862&ei=X7lzYf-mGaOO6rQPk5KgwAE&scisig=AAGBfm2bWEQrb4n2APMnhD8pKJnd8U_Hiw&oi=scholaralrt&hist=-jS5ZWEAAAAJ:6737764630979617194:AAGBfm1hiqk4ukR_iZ9wsWgS6t0E0P_2eQ&html=&folt=kw) by SEGi University and UniKL Business School Universiti Kuala Lumpur  in Academy of Entrepreneurship Journal, Vol 27, Sepcial Isssue 5, 2021 “FINTECH ADOPTION AMONG MILLENNIALS IN SELANGOR”  
+[Cited](https://scholar.google.de/scholar_url?url=https://www.researchgate.net/profile/Neeta-Jayabalan/publication/355214194_FINTECH_ADOPTION_AMONG_MILLENNIALS_IN_SELANGOR/links/6168eace66e6b95f07cb6ff3/FINTECH-ADOPTION-AMONG-MILLENNIALS-IN-SELANGOR.pdf&hl=en&sa=X&d=4213793895967753862&ei=X7lzYf-mGaOO6rQPk5KgwAE&scisig=AAGBfm2bWEQrb4n2APMnhD8pKJnd8U_Hiw&oi=scholaralrt&hist=-jS5ZWEAAAAJ:6737764630979617194:AAGBfm1hiqk4ukR_iZ9wsWgS6t0E0P_2eQ&html=&folt=kw) by SEGi University and UniKL Business School Universiti Kuala Lumpur  in Academy of Entrepreneurship Journal, Vol 27, Special Issue 5, 2021 “FINTECH ADOPTION AMONG MILLENNIALS IN SELANGOR”  
 Cited in “How FinTech changed Banking sector in Latvia”, University of Latvia, 2022
 
 Preview published as Editorial **“The Concept of an Open Standard Interface for Controlled Access to Payment Services (CAPS)**” in EPC Newsletter Issue 21 Jan 2014, [cited](http://link.springer.com/chapter/10.1057/9781137541215_6) by Springer publication “Transforming Payment Systems in Europe”, [cited](https://web.archive.org/web/20140821175910/http://www.transactives.com/onpayments/epcasummit/News/tabid/814/YearMonth/201311/ItemID/296/Default.aspx?Title=XS2ANewEUPaymentRevolution%3f) by Transactives – tweeted about byEPCA, [Innopay](https://twitter.com/epcasummit/status/433284951887577088) and [others](https://web.archive.org/web/20211208070423/http://demo.a-sit.at/wp-content/uploads/2017/03/Projektbericht-Sicherheitsaspekte-Web-APIs.pdf)
@@ -409,7 +409,7 @@ Reprinted in gtnews 31 May 2012 with this CV and referenced in [blog](https
 
 M. Salmony & Bo Harald, Chairman European Commission Expert Group on eInvoicing **[“E-Invoicing in Europe: Now and the future”](/assets/uploads/2019/01/JPSSeInvoicing.pdf)** in Journal of Payments Strategy & Systems, Vol. 4 No. 4 Dec 2010 pp 371-380 edited by IBM, McKinsey, Universities and (international and European (Central) Banks) etc. for an audience of over 1,500 senior industry professionals in 67 countries from financial institutions, as well as central banks, financial regulators, service providers, consultants and corporate treasurers.  
 Cited in [Master Thesis](http://scholar.google.de/scholar_url?hl=en&q=https://noppa.aalto.fi/noppa/kurssi/57e99902/luennot/57E99902_thesis_meng_tao.docx&sa=X&scisig=AAGBfm1Fd6--Md9zqku8goq-BcP5-CQEmw&oi=scholaralrt) by Meng Tao, Dept of Business Technology, Aalto University, School of Economics, 2012  
-Cited by Hemandez-Ortega et al in Information Systems and e-Business 2012  
+Cited by Hernández-Ortega et al in Information Systems and e-Business 2012  
 Cited by Veselá at al in [Procedia Economics and Finance](http://www.sciencedirect.com/science/article/pii/S2212567114004018) 2014  
 Cited by Veselá, Radiměřský & Toulová, Faculty of Business and Economics, Mendel University in Brno, Czech Republic in [“Aspects of Electronic Document Sharing”](https://web.archive.org/web/20220307210112/http://www.ku.ac.ke/schools/business/images/stories/research/brand_loyalty.pdf) ISSN 2045-810X, 2015  
 Cited in “Aspects of Electronic Document Sharing” of [International Journal of Sales Retail and Marketing](https://web.archive.org/web/20220307210112/http://www.ku.ac.ke/schools/business/images/stories/research/brand_loyalty.pdf) Vol 4 No 5, Poland, 2015  

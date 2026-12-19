@@ -56,7 +56,7 @@ LMU München, Juli 2000
 
 M. Birkelbach  
 “Vorgehensweise und Gestaltungsmöglichkeiten bei der Einführung von Wissensmanagement”  
-Institut für Wirtschaftinformatik, Johann-Wolfgang Goethe Universität, Frankfurt a. M., Oktober 2000
+Institut für Wirtschaftsinformatik, Johann-Wolfgang Goethe Universität, Frankfurt a. M., Oktober 2000
 
 A. Klöpfel  
 “Evaluation von Geschäftsmodellen für Finanzdienstleister im Business to Business Electronic Commerce”  
@@ -439,7 +439,7 @@ Geldinstitute, 6/2002
 
 M. Salmony, M. Birkelbach  
 “Ausblick auf die Bankenwelt von Morgen”  
-Marketing intern, Badischer Genossenschaftverband, Juni 2002
+Marketing intern, Badischer Genossenschaftsverband, Juni 2002
 
 M. Salmony et al.  
 Niederschrift der Podiumsdiskussion zu “Dienste Infrastruktur für UMTS: Schlüssel für innovative Anwendungen”  
