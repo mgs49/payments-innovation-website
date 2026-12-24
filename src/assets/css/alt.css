@@ -24,6 +24,7 @@
 /* ---------- Home: the band with the ribbon ---------- */
 .alt .hero { background: var(--navy); color: #fff; padding-top: 1.6rem; border-bottom: 3px solid var(--gold); }
 .alt .hero-logo { margin: 0 0 1.6rem; }
+.alt .hero-logo { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; }
 .alt .hero-logo img { display: block; width: 11.5rem; filter: invert(1); mix-blend-mode: screen; }
 .alt .hero h1 { color: #fff; font-size: clamp(2.4rem, 6.2vw, 4.6rem); line-height: 1.08; max-width: 19ch; margin: 0; }
 .alt .hero-art { color: var(--gold); margin-top: 1.2rem; }
