@@ -218,8 +218,12 @@ announced in tweet and Michael called [“personifizierte Cool Britannia”](htt
 
 **2020** Interview as leading industry expert by Consult Hyperion for Emerging Payments Association “Banking on Open Payments” report
 
+**May 2023** [“What’s next for Open Banking?”](https://worldline.com/en/home/main-navigation/resources/resources-hub/podcasts/what-s-next-for-open-banking-podcast), interview with David Daly in Worldline’s “Navigating Digital Payments” podcast series (audio below, 29 min)  
+<audio controls preload="none" src="/assets/audio/worldline-ndp-open-banking-2023.mp3"></audio>
+
 **November 2023** [“Are you ready for Digital Identity ?”](https://www.linkedin.com/posts/daviddaly-fbcs-citp_are-you-ready-for-digital-identity-activity-7127583648966430720-ajTL/?utm_source=share&utm_medium=member_ios), interview as the “extremely knowledgeable and entertaining” interviewee in Worldline’s “Navigating Digital Payments” podcast series.  
-Available on [Spotify](https://lnkd.in/e-FubeZx), [Apple](https://lnkd.in/e8JUNXRN), [Worldline](https://worldline.com/en/home/main-navigation/resources/resources-hub/podcasts/are-you-ready-for-digital-identity.html), etc
+Available on [Spotify](https://lnkd.in/e-FubeZx), [Apple](https://lnkd.in/e8JUNXRN), [Worldline](https://worldline.com/en/home/main-navigation/resources/resources-hub/podcasts/are-you-ready-for-digital-identity.html), etc (audio below, 29 min)  
+<audio controls preload="none" src="/assets/audio/worldline-ndp-digital-identity-2023.mp3"></audio>
 
 **February 2025** [Interview](https://www.linkedin.com/posts/payments-innovation-technology-currency-research_pitexchange-paymentsinnovation-technology-activity-7293550494608691200-YECd/?utm_source=share&utm_medium=member_ios&rcm=ACoAAACtqB4BWhjRNUzjWjzD423gigMJLhHB5AU) on Digital Assets with Currency Research ([episode page](https://currencyresearch.com/digital-assets-and-tokenization-of-payments-michael-salmony-season-2-episode-3/))
 
