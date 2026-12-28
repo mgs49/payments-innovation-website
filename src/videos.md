@@ -213,7 +213,8 @@ announced in tweet and Michael called [“personifizierte Cool Britannia”](htt
 
 **June 2020** Video interview (above) by Tony McLaughlin, head of Emerging Payments and Business Development in Citi’s Treasury and Trade Solutions, on the business and payments landscape post Covid. “As articulate and thoughtful as always”. [Promoted by Citi](https://www.linkedin.com/posts/tony-mclaughlin-7b627a3_citi-talks-payments-episode-1-activity-6676997327305138178-iSF8) as kicking off Citi’s series on what “the most insightful people in the world” say about the future of payments. Republished on LinkedIn and [Twitter](https://twitter.com/eW_eu/status/1275326334370226176?s=20) by [equensWorldline](https://www.youtube.com/watch?v=TPYu1tDvUe0)
 
-**July 2020** Interview by New Money Review on developments in digital finance, payments, innovation “breaking the grip of the platforms”
+**July 2020** Interview by New Money Review on developments in digital finance, payments, innovation “breaking the grip of the platforms” (audio below, 35 min)  
+<audio controls preload="none" src="/assets/audio/new-money-review-2020.mp3"></audio>
 
 **2020** Interview as leading industry expert by Consult Hyperion for Emerging Payments Association “Banking on Open Payments” report
 
